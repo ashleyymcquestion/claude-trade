@@ -1447,3 +1447,6 @@
 - TTWO last 230.45 (unrealized +$0.11; target 239.85, no stop). SPCX last 133.17 (unrealized -$0.13; target 161.05).
 - XRP paper: {"date": "2026-11-29", "xrp_price": 0.9465, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.4632}
 - Meme paper: {"day": "2026-11-28", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-11-29 12:41 PT midday run (Sunday - market closed)
+- Account $3.87 (unchanged; -$0.29 / -7.0% since $4.16). No real orders: TTWO/SPCX planners say market closed; crypto kill switch on; gap rule off. TTWO last 230.45 (target 239.85), SPCX last 133.17 (target 161.05).
