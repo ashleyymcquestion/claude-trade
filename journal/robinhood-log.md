@@ -1461,3 +1461,9 @@
 - Options lab (paper): opened 6 (STX momentum call; NVDA/PLTR budget calls/puts, Dec 31); closed 2 (NTSK momentum call target +$365, TSN follow-flow stop -$55). Totals 122 closed, 34 wins, -$11,677; 20 open.
 - XRP paper: {"date": "2026-11-30", "xrp_price": 0.9285, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.4355}
 - Meme paper: {"day": "2026-11-29", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-11-30 midday run (12:42 PM PT)
+- Account $4.00 (+$0.13 vs Nov 29 $3.87; -$0.16 / -3.8% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
+- No real orders: stock bot no signals (not halted); TTWO holds at 237.20 (unrealized +$0.20; target 239.85, no stop); SPCX holds at 136.76 (unrealized -$0.11; target 161.05); CHIP disabled.
+- Dual Thrust paper: closed 1 (-0.24%); scoreboard 1 closed, not ready.
+- Gap paper closed 5 at end of day (KNTK -0.1%, MSTR -1.3%, HMY +0.2%, SHOP +1.9%, SBSW +0.8%); gaps scoreboard 116 closed, 54.3% wins, avg +0.62%, ready_for_real_money (rule off; not traded).

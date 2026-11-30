@@ -337,8 +337,8 @@ gainers,PANW,2026-11-30,402.56,656.46,up 9.8% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,WDC,2026-11-30,318.9,656.46,up 9.2% today,open,0,,0.0,0.0,,0.0,0.0
 options,GXO,2026-11-30,56.89,656.46,"options volume 3.2x normal, calls 683.4x puts",open,0,,0.0,0.0,,0.0,0.0
 options,SIG,2026-11-30,112.84,656.46,"options volume 3.1x normal, calls 4.3x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,KNTK,2026-11-30,56.505,656.46,opened 6.9% below yesterday's close 59.80,open,0,,0.0,0.0,,59.8,0.0
-gaps,MSTR,2026-11-30,79.895,656.46,opened 4.5% below yesterday's close 81.58,open,0,,0.0,0.0,,81.58,0.0
-gaps,HMY,2026-11-30,14.015,656.46,opened 4.3% below yesterday's close 14.62,open,0,,0.0,0.0,,14.62,0.0
-gaps,SHOP,2026-11-30,135.06,656.46,opened 4.1% below yesterday's close 141.88,open,0,,0.0,0.0,,141.88,0.0
-gaps,SBSW,2026-11-30,8.165,656.46,opened 3.9% below yesterday's close 8.51,open,0,,0.0,0.0,,8.505,0.0
+gaps,KNTK,2026-11-30,56.505,656.46,opened 6.9% below yesterday's close 59.80,closed,1,2026-11-30,56.46,659.84,end of day,59.8,0.0
+gaps,MSTR,2026-11-30,79.895,656.46,opened 4.5% below yesterday's close 81.58,closed,1,2026-11-30,78.8295,659.84,end of day,81.58,0.0
+gaps,HMY,2026-11-30,14.015,656.46,opened 4.3% below yesterday's close 14.62,closed,1,2026-11-30,14.039,659.84,end of day,14.62,0.0
+gaps,SHOP,2026-11-30,135.06,656.46,opened 4.1% below yesterday's close 141.88,closed,1,2026-11-30,137.6,659.84,end of day,141.88,0.0
+gaps,SBSW,2026-11-30,8.165,656.46,opened 3.9% below yesterday's close 8.51,closed,1,2026-11-30,8.23,659.84,end of day,8.505,0.0
