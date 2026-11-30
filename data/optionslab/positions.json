@@ -2972,11 +2972,13 @@
   "ev": 63.66,
   "max_profit": 9201.0,
   "max_loss": 100.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-11-30",
+  "exit_reason": "stop",
+  "pnl": -55.0,
+  "ret": -0.55,
+  "exit_value": 0.45,
+  "underlying_exit": 62.78
  },
  {
   "id": "7a00d28c",
@@ -3373,11 +3375,13 @@
   "ev": -61.68,
   "max_profit": 3098.0,
   "max_loss": 235.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-11-30",
+  "exit_reason": "target",
+  "pnl": 365.0,
+  "ret": 1.5532,
+  "exit_value": 6.0,
+  "underlying_exit": 28.98
  },
  {
   "id": "4f280280",
@@ -4186,6 +4190,180 @@
   "ev": -84.6,
   "max_profit": 26536.0,
   "max_loss": 93.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "899260bb",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "STX",
+  "expiration": "2026-12-31",
+  "legs": [
+   {
+    "instrument_id": "f536f47f-6ec5-4026-87aa-8f50b25a1905",
+    "type": "call",
+    "action": "buy",
+    "strike": 560.0,
+    "entry": 60.7
+   }
+  ],
+  "net_debit": 60.7,
+  "opened": "2026-11-30",
+  "underlying_entry": 559.72,
+  "vol": 1.1162,
+  "pop": 0.3212,
+  "ev": 1528.89,
+  "max_profit": 77866.0,
+  "max_loss": 6070.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "f7af89a9",
+  "strategy": "budget/call-2d",
+  "structure": "call_nearest",
+  "underlying": "NVDA",
+  "expiration": "2026-12-31",
+  "legs": [
+   {
+    "instrument_id": "c9e3c0bc-3217-4d01-a014-57787215ba42",
+    "type": "call",
+    "action": "buy",
+    "strike": 195.0,
+    "entry": 0.9
+   }
+  ],
+  "net_debit": 0.9,
+  "opened": "2026-11-30",
+  "underlying_entry": 148.855,
+  "vol": 1.0556,
+  "pop": 0.1564,
+  "ev": 519.9,
+  "max_profit": 17622.0,
+  "max_loss": 90.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "942744a8",
+  "strategy": "budget/put-2d",
+  "structure": "put_nearest",
+  "underlying": "PLTR",
+  "expiration": "2026-12-31",
+  "legs": [
+   {
+    "instrument_id": "c1bfbbf5-30d5-458f-b044-3f4776f750fb",
+    "type": "put",
+    "action": "buy",
+    "strike": 130.0,
+    "entry": 1.0
+   }
+  ],
+  "net_debit": 1.0,
+  "opened": "2026-11-30",
+  "underlying_entry": 172.025,
+  "vol": 0.6455,
+  "pop": 0.0812,
+  "ev": -5.51,
+  "max_profit": 7739.0,
+  "max_loss": 100.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "7d1f9664",
+  "strategy": "budget/put-5d",
+  "structure": "put_nearest",
+  "underlying": "PLTR",
+  "expiration": "2026-12-31",
+  "legs": [
+   {
+    "instrument_id": "c1bfbbf5-30d5-458f-b044-3f4776f750fb",
+    "type": "put",
+    "action": "buy",
+    "strike": 130.0,
+    "entry": 1.0
+   }
+  ],
+  "net_debit": 1.0,
+  "opened": "2026-11-30",
+  "underlying_entry": 172.025,
+  "vol": 0.6455,
+  "pop": 0.0812,
+  "ev": -5.51,
+  "max_profit": 7739.0,
+  "max_loss": 100.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "a15e6af5",
+  "strategy": "budget/put-7d",
+  "structure": "put_nearest",
+  "underlying": "NVDA",
+  "expiration": "2026-12-31",
+  "legs": [
+   {
+    "instrument_id": "9426a44a-7843-443a-9c20-c13ecd8395f2",
+    "type": "put",
+    "action": "buy",
+    "strike": 105.0,
+    "entry": 0.83
+   }
+  ],
+  "net_debit": 0.83,
+  "opened": "2026-11-30",
+  "underlying_entry": 148.855,
+  "vol": 1.0556,
+  "pop": 0.1657,
+  "ev": 185.65,
+  "max_profit": 5951.0,
+  "max_loss": 83.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "b641846e",
+  "strategy": "budget/put-7d",
+  "structure": "put_nearest",
+  "underlying": "PLTR",
+  "expiration": "2026-12-31",
+  "legs": [
+   {
+    "instrument_id": "c1bfbbf5-30d5-458f-b044-3f4776f750fb",
+    "type": "put",
+    "action": "buy",
+    "strike": 130.0,
+    "entry": 1.0
+   }
+  ],
+  "net_debit": 1.0,
+  "opened": "2026-11-30",
+  "underlying_entry": 172.025,
+  "vol": 0.6455,
+  "pop": 0.0812,
+  "ev": -5.51,
+  "max_profit": 7739.0,
+  "max_loss": 100.0,
   "status": "open",
   "closed": "",
   "exit_reason": "",
