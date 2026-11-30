@@ -1455,7 +1455,7 @@
 - Account ~$3.87 (unchanged over the weekend; -$0.29 / -7.0% since $4.16). No real orders: TTWO/SPCX planners say market closed; crypto kill switch on; gap rule off. No day-trading practice (no session). TTWO last 230.45 (target 239.85), SPCX last 133.17 (target 161.05). Market reopens Mon Nov 30.
 
 ## 2026-11-30 morning run (7:41 AM PT)
-- Account $3.98 (+$0.11 vs Nov 29 $3.87; -$0.18 / -4.4% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
+- Account $3.98 (+$0.11 vs Nov 29 $3.87; -$0.18 / -4.3% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
 - No real orders: stock bot no signals (not halted); TTWO planner holds at 235.75 (unrealized +$0.18; target 239.85, no stop, trail only above target); SPCX holds at 136.04 (unrealized -$0.11; target 161.05); CHIP disabled; Dual Thrust nothing.
 - Watchlab (paper): opened 12 (SMMT, LIND, STX, PANW, WDC, GXO, SIG, KNTK, MSTR, HMY, SHOP, SBSW); closed 7 (CIEN +13.8%, DELL -2.3%, CLS +5.6%, GAP +12.2%, CTSH +5.4%, GIS -5.2%, MTDR -1.2%); ROKU unpriced. Options and gaps sources still ready_for_real_money (paper only; not traded).
 - Options lab (paper): opened 6 (STX momentum call; NVDA/PLTR budget calls/puts, Dec 31); closed 2 (NTSK momentum call target +$365, TSN follow-flow stop -$55). Totals 122 closed, 34 wins, -$11,677; 20 open.
