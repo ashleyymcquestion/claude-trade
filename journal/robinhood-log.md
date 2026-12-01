@@ -1482,3 +1482,8 @@
 - Options lab (paper): opened 4 (DLO/KHC follow-flow calls, CBRS/BE momentum calls); closed 4 (APP momentum call target +$4,070; NVDA/QQQ budget contracts -$30, -$62, -$61). Totals 126 closed, 35 wins, -$7,760; 20 open.
 - XRP paper: {"date": "2026-12-01", "xrp_price": 0.9549, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.4762}
 - Meme paper: {"day": "2026-11-30", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-12-01 midday run (12:42 PM PT)
+- Account $4.06 (+$0.05 vs Nov 30 $4.01; -$0.10 / -2.4% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
+- No real orders. TTWO 240.97 (unrealized +$0.25): trailing exit armed, peak 242.05, sells at or below 239.85 - holding. SPCX holds at 138.21 (unrealized -$0.10; target 161.05). CHIP disabled. Stock bot: no signals (drawdown-breaker note from the morning still applies).
+- Dual Thrust paper: nothing new. Gap paper closed 5 at end of day (MWH +5.4%, LFTO +3.2%, CPRT +0.2%, RBRK -1.4%, PCVX -2.2%); gaps scoreboard 121 closed, 54.5% wins, avg +0.64%, ready_for_real_money (rule off; not traded).

@@ -349,8 +349,8 @@ gainers,HUT,2026-12-01,64.61,665.41,up 14.7% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,CIFR,2026-12-01,7.235,665.41,up 14.5% today,open,0,,0.0,0.0,,0.0,0.0
 options,DLO,2026-12-01,12.63,665.41,"options volume 7.0x normal, calls 642.5x puts",open,0,,0.0,0.0,,0.0,0.0
 options,KHC,2026-12-01,25.235,665.41,"options volume 4.8x normal, calls 63.6x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,PCVX,2026-12-01,50.705,665.41,opened 16.3% below yesterday's close 65.03,open,0,,0.0,0.0,,65.03,0.0
-gaps,RBRK,2026-12-01,101.9695,665.41,opened 15.5% below yesterday's close 116.86,open,0,,0.0,0.0,,116.86,0.0
-gaps,LFTO,2026-12-01,23.33,665.41,opened 6.0% below yesterday's close 24.78,open,0,,0.0,0.0,,24.78,0.0
-gaps,MWH,2026-12-01,26.825,665.41,opened 5.1% below yesterday's close 27.59,open,0,,0.0,0.0,,27.59,0.0
-gaps,CPRT,2026-12-01,30.385,665.41,opened 5.1% below yesterday's close 31.99,open,0,,0.0,0.0,,31.99,0.0
+gaps,PCVX,2026-12-01,50.705,665.41,opened 16.3% below yesterday's close 65.03,closed,1,2026-12-01,49.585,670.51,end of day,65.03,0.0
+gaps,RBRK,2026-12-01,101.9695,665.41,opened 15.5% below yesterday's close 116.86,closed,1,2026-12-01,100.58,670.51,end of day,116.86,0.0
+gaps,LFTO,2026-12-01,23.33,665.41,opened 6.0% below yesterday's close 24.78,closed,1,2026-12-01,24.08,670.51,end of day,24.78,0.0
+gaps,MWH,2026-12-01,26.825,665.41,opened 5.1% below yesterday's close 27.59,closed,1,2026-12-01,28.26,670.51,filled,27.59,0.0
+gaps,CPRT,2026-12-01,30.385,665.41,opened 5.1% below yesterday's close 31.99,closed,1,2026-12-01,30.455,670.51,end of day,31.99,0.0
