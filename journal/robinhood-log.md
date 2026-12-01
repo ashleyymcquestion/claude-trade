@@ -1472,3 +1472,13 @@
 - Account $4.01 (+$0.14 vs Nov 29 $3.87; -$0.15 / -3.6% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
 - No real orders: TTWO/SPCX planners say market closed; stock bot idle after hours; CHIP disabled. TTWO closed 237.61 (unrealized +$0.20; target 239.85, no stop). SPCX closed 137.92 (unrealized -$0.10; target 161.05).
 - TTWO day-trading practice: added 39 bars; ORB30 traded today +0.78%. Dual Thrust $92.43 (5 trades, 40% wins), ORB30 $98.40 (7 trades, 43% wins), hold $104.51.
+
+## 2026-12-01 morning run (7:41 AM PT)
+- Account $4.08 (+$0.07 vs Nov 30 $4.01; -$0.08 / -1.9% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
+- TTWO 242.05 crossed the 239.85 target: trailing exit now armed (peak 242.05, sells at or below 239.85). Unrealized +$0.26. No order printed.
+- SPCX holds at 139.43 (unrealized -$0.09; target 161.05). CHIP disabled. Dual Thrust nothing.
+- Stock bot: no signals, no orders. NOTE: its log reports a drawdown breaker "active since 2026-11-20 ... needs reset_drawdown" (current drawdown 3.63%, limit 15%). Not reset (not in the runbook); it blocks nothing today (no signals, $0 cash). Flagged to the user.
+- Watchlab (paper): opened 12 (CBRS, BE, SLS, HUT, CIFR, DLO, KHC, PCVX, RBRK, LFTO, MWH, CPRT); closed 7 (SMMT +19.1% target, COGT +16.7% target, CRWV +3.5%, PFGC +1.4%, DDOG -1.7%, HPE -3.8%, ARM -4.7%); ROKU unpriced. ready_for_real_money: options (25 closed, 60% wins, +1.0%) and gaps (116 closed, 54.3%, +0.62%) - paper only, not traded.
+- Options lab (paper): opened 4 (DLO/KHC follow-flow calls, CBRS/BE momentum calls); closed 4 (APP momentum call target +$4,070; NVDA/QQQ budget contracts -$30, -$62, -$61). Totals 126 closed, 35 wins, -$7,760; 20 open.
+- XRP paper: {"date": "2026-12-01", "xrp_price": 0.9549, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.4762}
+- Meme paper: {"day": "2026-11-30", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
