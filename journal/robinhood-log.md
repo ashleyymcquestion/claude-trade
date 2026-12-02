@@ -1487,3 +1487,10 @@
 - Account $4.06 (+$0.05 vs Nov 30 $4.01; -$0.10 / -2.4% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
 - No real orders. TTWO 240.97 (unrealized +$0.25): trailing exit armed, peak 242.05, sells at or below 239.85 - holding. SPCX holds at 138.21 (unrealized -$0.10; target 161.05). CHIP disabled. Stock bot: no signals (drawdown-breaker note from the morning still applies).
 - Dual Thrust paper: nothing new. Gap paper closed 5 at end of day (MWH +5.4%, LFTO +3.2%, CPRT +0.2%, RBRK -1.4%, PCVX -2.2%); gaps scoreboard 121 closed, 54.5% wins, avg +0.64%, ready_for_real_money (rule off; not traded).
+
+## 2026-12-01 evening run (8:41 PM PT)
+- Account $4.06 (+$0.05 vs Nov 30 $4.01; -$0.10 / -2.4% since $4.16). Cash $0. Crypto kill switch on. Gap rule off. No pending stock orders.
+- No real orders: TTWO/SPCX planners say market closed; stock bot idle after hours; CHIP disabled.
+- TTWO closed 240.78 (unrealized +$0.24); trailing exit armed, peak 242.05, sell level 239.85. Note: the 10-minute bars show an intraday low of 239.68 around 1:40 PM ET, briefly under the sell level between runs; the planner only checks at run times, so nothing fired.
+- SPCX closed 137.50 (unrealized -$0.10; target 161.05).
+- TTWO day-trading practice: added 39 bars; ORB30 traded today +0.44%. Dual Thrust $92.43 (5 trades, 40% wins), ORB30 $98.84 (8 trades, 50% wins), hold $105.80.
