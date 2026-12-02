@@ -41,4 +41,4 @@ date,value,cash,crypto,note
 2026-11-29,3.87,0.00,0.00,Weekend - market closed (TTWO last 230.45)
 2026-11-30,4.01,0.00,0.00,No real orders (TTWO close 237.61)
 2026-12-01,4.06,0.00,0.00,No real orders (TTWO close 240.78; trailing armed)
-2026-12-02,4.03,3.14,0.00,Morning: SOLD TTWO 0.013103 @ 239.60 = $3.14 (gain +$0.23); cash idle
+2026-12-02,4.05,3.14,0.00,Sold TTWO 0.013103 @ 239.60 (+$0.23) in morning; midday no orders

@@ -1503,3 +1503,8 @@
 - Watchlab (paper): opened 11 (NWL, LFTO, SMMT, GTLB, USAR, MTDR, MDB, ALAB, CRDO, NTAP, M); closed 7 (USAR +13.7%, ANF +5.7%, AMTM +1.1%, INSM +0.5%, DKS -3.9%, SIG -8.7% stop, CBRS -8.9% stop); ROKU unpriced. ready_for_real_money: options (26 closed, 57.7%, +0.63%) and gaps (121 closed, 54.5%, +0.64%) - paper only, not traded.
 - Options lab (paper): opened 5 (NWL/LFTO momentum calls, NVDA/QQQ budget contracts, Jan 15); closed 2 (NVDA call -$19, PLTR put -$62). Totals 128 closed, 35 wins, -$7,841; 23 open.
 - XRP/meme paper ran (see logs).
+
+## 2026-12-02 midday run (12:41 PM PT)
+- Account $4.05 (-$0.01 vs Dec 1 $4.06; -$0.11 / -2.6% since $4.16). Cash $3.14 idle (from this morning's TTWO sale). Crypto kill switch on. Gap rule off. No pending stock orders.
+- No real orders: TTWO test finished (TTWO now 242.14, above this morning's 239.60 sale); SPCX holds at 139.98 (unrealized -$0.09; target 161.05); stock bot no signals (drawdown breaker still reported); CHIP disabled.
+- Dual Thrust paper: nothing new. Gap paper closed 5 at end of day (ALAB +5.9%, CRDO +3.9%, NTAP -1.7%, MDB -2.4%, M -3.2%); gaps scoreboard 126 closed, 54.0% wins, avg +0.64%, ready_for_real_money (rule off; not traded).

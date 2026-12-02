@@ -360,8 +360,8 @@ gainers,SMMT,2026-12-02,25.8817,663.705,up 10.2% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,GTLB,2026-12-02,52.3701,663.705,up 10.1% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,USAR,2026-12-02,7.9555,663.705,up 8.7% today,open,0,,0.0,0.0,,0.0,0.0
 options,MTDR,2026-12-02,52.05,663.705,"options volume 5.0x normal, calls 20109.0x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,MDB,2026-12-02,282.3,663.705,opened 12.2% below yesterday's close 336.64,open,0,,0.0,0.0,,336.64,0.0
-gaps,ALAB,2026-12-02,197.995,663.705,opened 8.9% below yesterday's close 226.18,open,0,,0.0,0.0,,226.18,0.0
-gaps,CRDO,2026-12-02,108.15,663.705,opened 6.8% below yesterday's close 117.14,open,0,,0.0,0.0,,117.14,0.0
-gaps,NTAP,2026-12-02,169.08,663.705,opened 6.5% below yesterday's close 179.79,open,0,,0.0,0.0,,179.79,0.0
-gaps,M,2026-12-02,21.665,663.705,opened 6.0% below yesterday's close 24.79,open,0,,0.0,0.0,,24.79,0.0
+gaps,MDB,2026-12-02,282.3,663.705,opened 12.2% below yesterday's close 336.64,closed,1,2026-12-02,275.645,668.23,end of day,336.64,0.0
+gaps,ALAB,2026-12-02,197.995,663.705,opened 8.9% below yesterday's close 226.18,closed,1,2026-12-02,209.64,668.23,end of day,226.18,0.0
+gaps,CRDO,2026-12-02,108.15,663.705,opened 6.8% below yesterday's close 117.14,closed,1,2026-12-02,112.355,668.23,end of day,117.14,0.0
+gaps,NTAP,2026-12-02,169.08,663.705,opened 6.5% below yesterday's close 179.79,closed,1,2026-12-02,166.205,668.23,end of day,179.79,0.0
+gaps,M,2026-12-02,21.665,663.705,opened 6.0% below yesterday's close 24.79,closed,1,2026-12-02,20.975,668.23,end of day,24.79,0.0
