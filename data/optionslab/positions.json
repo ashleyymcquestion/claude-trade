@@ -4256,11 +4256,13 @@
   "ev": 519.9,
   "max_profit": 17622.0,
   "max_loss": 90.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-02",
+  "exit_reason": "held 2 days",
+  "pnl": -19.0,
+  "ret": -0.2111,
+  "exit_value": 0.71,
+  "underlying_exit": 150.56
  },
  {
   "id": "942744a8",
@@ -4285,11 +4287,13 @@
   "ev": -5.51,
   "max_profit": 7739.0,
   "max_loss": 100.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-02",
+  "exit_reason": "held 2 days",
+  "pnl": -62.0,
+  "ret": -0.62,
+  "exit_value": 0.38,
+  "underlying_exit": 182.0229
  },
  {
   "id": "7d1f9664",
@@ -4488,6 +4492,151 @@
   "ev": 1425.91,
   "max_profit": 31216.0,
   "max_loss": 2485.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "923d38ce",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "NWL",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "072b09b6-32f9-4b1d-b73d-5e2d6e842590",
+    "type": "call",
+    "action": "buy",
+    "strike": 7.0,
+    "entry": 0.45
+   }
+  ],
+  "net_debit": 0.45,
+  "opened": "2026-12-02",
+  "underlying_entry": 6.9,
+  "vol": 0.821,
+  "pop": 0.3471,
+  "ev": 31.5,
+  "max_profit": 980.0,
+  "max_loss": 45.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "e4d7909f",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "LFTO",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "7ee5cf47-1f78-4149-aad6-728787785400",
+    "type": "call",
+    "action": "buy",
+    "strike": 30.0,
+    "entry": 1.75
+   }
+  ],
+  "net_debit": 1.75,
+  "opened": "2026-12-02",
+  "underlying_entry": 26.7741,
+  "vol": 1.0767,
+  "pop": 0.2653,
+  "ev": 113.79,
+  "max_profit": 3519.0,
+  "max_loss": 175.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "0e26be31",
+  "strategy": "budget/call-5d",
+  "structure": "call_nearest",
+  "underlying": "NVDA",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "e74a5f5b-924f-47fc-9fee-18cf656baeb1",
+    "type": "call",
+    "action": "buy",
+    "strike": 205.0,
+    "entry": 0.9
+   }
+  ],
+  "net_debit": 0.9,
+  "opened": "2026-12-02",
+  "underlying_entry": 150.56,
+  "vol": 1.0645,
+  "pop": 0.1558,
+  "ev": 673.82,
+  "max_profit": 17047.0,
+  "max_loss": 90.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "754e75f2",
+  "strategy": "budget/put-2d",
+  "structure": "put_nearest",
+  "underlying": "NVDA",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "cdcd12b5-f047-4943-bf15-1b88bfec24db",
+    "type": "put",
+    "action": "buy",
+    "strike": 105.0,
+    "entry": 0.77
+   }
+  ],
+  "net_debit": 0.77,
+  "opened": "2026-12-02",
+  "underlying_entry": 150.56,
+  "vol": 1.0645,
+  "pop": 0.2085,
+  "ev": 326.94,
+  "max_profit": 5906.0,
+  "max_loss": 77.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "fb25c2f6",
+  "strategy": "budget/put-2d",
+  "structure": "put_nearest",
+  "underlying": "QQQ",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "63f9d08c-c5d5-4a41-920a-e848e7cf5f8b",
+    "type": "put",
+    "action": "buy",
+    "strike": 450.0,
+    "entry": 0.5
+   }
+  ],
+  "net_debit": 0.5,
+  "opened": "2026-12-02",
+  "underlying_entry": 663.82,
+  "vol": 0.4213,
+  "pop": 0.0047,
+  "ev": -40.38,
+  "max_profit": 25035.0,
+  "max_loss": 50.0,
   "status": "open",
   "closed": "",
   "exit_reason": "",

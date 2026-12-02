@@ -1494,3 +1494,12 @@
 - TTWO closed 240.78 (unrealized +$0.24); trailing exit armed, peak 242.05, sell level 239.85. Note: the 10-minute bars show an intraday low of 239.68 around 1:40 PM ET, briefly under the sell level between runs; the planner only checks at run times, so nothing fired.
 - SPCX closed 137.50 (unrealized -$0.10; target 161.05).
 - TTWO day-trading practice: added 39 bars; ORB30 traded today +0.44%. Dual Thrust $92.43 (5 trades, 40% wins), ORB30 $98.84 (8 trades, 50% wins), hold $105.80.
+
+## 2026-12-02 morning run (7:41 AM PT)
+- REAL ORDER: TTWO trailing exit fired. rh-ttwo-plan printed SELL 0.013103 TTWO market (ref aefd0366-4308-58d3-b07c-b1e31b26ea74; reason "trailing exit: 239.60 <= 239.85, peak 242.05"). Reviewed (no order_checks alerts), placed, filled at $239.60 (order 6b103c5e-7b49-4419-8289-303022ace9e9). Proceeds $3.14 vs cost $2.91: realized +$0.23 (+7.9%). Recorded with rh-ttwo-record; ledger status done. Note: the fill was $0.25 below the $239.85 sell level (the trigger fires at <= 239.85 and a market order fills at the current price), still well above the $222.08 buy price, so no loss.
+- Account $4.03 (-$0.03 vs Dec 1 $4.06; -$0.13 / -3.1% since $4.16). Cash $3.14 now idle; SPCX holds at 137.31 (unrealized -$0.10; target 161.05).
+- Stock bot (cash 3.14): no signals, no orders; drawdown breaker still reported active ("needs reset_drawdown"). Not reset. With cash now in the account, this breaker would block stock-bot buys if signals came. Flagged to the user.
+- TTWO planner after the sale: "test finished; nothing to do". Crypto kill switch on; gap rule off; CHIP disabled; Dual Thrust nothing.
+- Watchlab (paper): opened 11 (NWL, LFTO, SMMT, GTLB, USAR, MTDR, MDB, ALAB, CRDO, NTAP, M); closed 7 (USAR +13.7%, ANF +5.7%, AMTM +1.1%, INSM +0.5%, DKS -3.9%, SIG -8.7% stop, CBRS -8.9% stop); ROKU unpriced. ready_for_real_money: options (26 closed, 57.7%, +0.63%) and gaps (121 closed, 54.5%, +0.64%) - paper only, not traded.
+- Options lab (paper): opened 5 (NWL/LFTO momentum calls, NVDA/QQQ budget contracts, Jan 15); closed 2 (NVDA call -$19, PLTR put -$62). Totals 128 closed, 35 wins, -$7,841; 23 open.
+- XRP/meme paper ran (see logs).
