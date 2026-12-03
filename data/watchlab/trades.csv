@@ -372,9 +372,9 @@ gainers,IONQ,2026-12-03,33.8,669.52,up 17.4% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,PANW,2026-12-03,472.27,669.52,up 16.8% today,open,0,,0.0,0.0,,0.0,0.0
 options,GFS,2026-12-03,41.805,669.52,"options volume 3.8x normal, calls 6.9x puts",open,0,,0.0,0.0,,0.0,0.0
 options,IBM,2026-12-03,272.59,669.52,"options volume 3.3x normal, calls 6.5x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,VSXY,2026-12-03,74.585,669.52,opened 18.7% below yesterday's close 96.57,open,0,,0.0,0.0,,96.57,0.0
-gaps,DXCM,2026-12-03,72.49,669.52,opened 13.9% below yesterday's close 85.12,open,0,,0.0,0.0,,85.12,0.0
-gaps,MSTR,2026-12-03,73.358,669.52,opened 12.7% below yesterday's close 83.94,open,0,,0.0,0.0,,83.94,0.0
-gaps,GLXY,2026-12-03,11.84,669.52,opened 11.3% below yesterday's close 12.45,open,0,,0.0,0.0,,12.45,0.0
-gaps,CRM,2026-12-03,173.865,669.52,opened 10.2% below yesterday's close 192.08,open,0,,0.0,0.0,,192.08,0.0
+gaps,VSXY,2026-12-03,74.585,669.52,opened 18.7% below yesterday's close 96.57,closed,1,2026-12-03,70.0801,672.005,end of day,96.57,0.0
+gaps,DXCM,2026-12-03,72.49,669.52,opened 13.9% below yesterday's close 85.12,closed,1,2026-12-03,71.4,672.005,end of day,85.12,0.0
+gaps,MSTR,2026-12-03,73.358,669.52,opened 12.7% below yesterday's close 83.94,closed,1,2026-12-03,70.8599,672.005,end of day,83.94,0.0
+gaps,GLXY,2026-12-03,11.84,669.52,opened 11.3% below yesterday's close 12.45,closed,1,2026-12-03,11.79,672.005,end of day,12.45,0.0
+gaps,CRM,2026-12-03,173.865,669.52,opened 10.2% below yesterday's close 192.08,closed,1,2026-12-03,181.545,672.005,end of day,192.08,0.0
 stacked,IBM,2026-12-03,272.59,669.52,flagged by gainers + options,open,0,,0.0,0.0,,0.0,0.0

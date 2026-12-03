@@ -1522,3 +1522,9 @@
 - Dual Thrust: nothing. Watchlab: 13 opened, 12 closed (paper). Options lab: 4 opened, 2 closed (paper); totals 130 closed, 35 wins, -$7,986, 25 open.
 - Ready for real money (paper only, not traded): options (28 closed, 57.1%), gaps (126 closed, 54.0%).
 - XRP paper 1.94; meme paper: no trades.
+
+## 2026-12-03 midday run (20:41Z)
+- Account $4.05 (cash $3.14 + SPCX 0.006519 sh @ 140.00). No real orders placed.
+- TTWO test finished; planner nothing to do (TTWO 231.37). SPCX hold (target 161.05). CHIP disabled. Gap rule off. Kill switch true.
+- Stock bot: no signals; drawdown breaker still active (needs reset_drawdown), not reset.
+- Dual Thrust paper: nothing new. Gap paper: closed today's 5 gap trades; scoreboard 131 closed, 52.7%, ready_for_real_money (paper only, not traded).
