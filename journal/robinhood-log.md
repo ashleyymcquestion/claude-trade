@@ -1543,3 +1543,11 @@
 - Options lab (paper): 0 opened, 7 closed today (-$4,203; three long-call stops incl. -$3,210). Total 137 closed, 37 wins, -$12,189; 18 open.
 - XRP paper $1.94 vs hold $1.24; meme paper: no trades.
 - Real orders placed: none.
+
+## 2026-12-04 midday run (20:41Z)
+- Account $3.996 (cash $3.14). Kill switch on (crypto paused); gap rule off; no pending stock orders.
+- TTWO 231.19: test finished, nothing to do. SPCX 131.39: hold (target 161.05). CHIP disabled.
+- Stock bot: no signals, not halted; drawdown breaker still latched since Nov 20 (5.61%), not reset.
+- Gap paper (end of day): CBRS -2.0%, COHR +1.5%, ARM -1.2%, ALAB +1.0%, CRDO -0.9%. Gaps scoreboard 136 closed, 52.2% wins, ready_for_real_money (paper only, not traded).
+- Dual Thrust paper: nothing opened/closed.
+- Real orders placed: none.

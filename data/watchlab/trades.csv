@@ -383,8 +383,8 @@ gainers,S,2026-12-04,29.77,656.7801,up 12.0% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,VSXY,2026-12-04,76.875,656.7801,up 11.0% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,KR,2026-12-04,71.858,656.7801,up 6.1% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,ACN,2026-12-04,264.585,656.7801,up 6.0% today,open,0,,0.0,0.0,,0.0,0.0
-gaps,CBRS,2026-12-04,108.5,656.7801,opened 9.4% below yesterday's close 128.19,open,0,,0.0,0.0,,128.19,0.0
-gaps,COHR,2026-12-04,243.145,656.7801,opened 9.0% below yesterday's close 270.18,open,0,,0.0,0.0,,270.18,0.0
-gaps,ARM,2026-12-04,162.4833,656.7801,opened 8.4% below yesterday's close 179.82,open,0,,0.0,0.0,,179.82,0.0
-gaps,ALAB,2026-12-04,197.37,656.7801,opened 7.7% below yesterday's close 217.96,open,0,,0.0,0.0,,217.96,0.0
-gaps,CRDO,2026-12-04,102.73,656.7801,opened 7.7% below yesterday's close 113.61,open,0,,0.0,0.0,,113.61,0.0
+gaps,CBRS,2026-12-04,108.5,656.7801,opened 9.4% below yesterday's close 128.19,closed,1,2026-12-04,106.34,653.68,end of day,128.19,0.0
+gaps,COHR,2026-12-04,243.145,656.7801,opened 9.0% below yesterday's close 270.18,closed,1,2026-12-04,246.84,653.68,end of day,270.18,0.0
+gaps,ARM,2026-12-04,162.4833,656.7801,opened 8.4% below yesterday's close 179.82,closed,1,2026-12-04,160.6,653.68,end of day,179.82,0.0
+gaps,ALAB,2026-12-04,197.37,656.7801,opened 7.7% below yesterday's close 217.96,closed,1,2026-12-04,199.44,653.68,end of day,217.96,0.0
+gaps,CRDO,2026-12-04,102.73,656.7801,opened 7.7% below yesterday's close 113.61,closed,1,2026-12-04,101.79,653.68,end of day,113.61,0.0
