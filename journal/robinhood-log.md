@@ -1528,3 +1528,8 @@
 - TTWO test finished; planner nothing to do (TTWO 231.37). SPCX hold (target 161.05). CHIP disabled. Gap rule off. Kill switch true.
 - Stock bot: no signals; drawdown breaker still active (needs reset_drawdown), not reset.
 - Dual Thrust paper: nothing new. Gap paper: closed today's 5 gap trades; scoreboard 131 closed, 52.7%, ready_for_real_money (paper only, not traded).
+
+## 2026-12-03 evening run (04:41Z Dec 4)
+- Account $4.03 (cash $3.14 + SPCX 0.006519 sh; close 138.74, after-hours 136.36). No real orders placed.
+- TTWO closed 229.20 (test finished). Planners: market closed. CHIP disabled. Gap off. Kill switch true. Stock bot: no signals; drawdown breaker still flagged.
+- TTWO day-trading practice (paper): 39 bars added. Dual Thrust k0.3 5 trades, 40% wins, $92.43; ORB-30 8 trades, 50% wins, $98.84; buy-and-hold $100.75 (15 days).
