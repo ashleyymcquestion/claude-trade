@@ -1533,3 +1533,13 @@
 - Account $4.03 (cash $3.14 + SPCX 0.006519 sh; close 138.74, after-hours 136.36). No real orders placed.
 - TTWO closed 229.20 (test finished). Planners: market closed. CHIP disabled. Gap off. Kill switch true. Stock bot: no signals; drawdown breaker still flagged.
 - TTWO day-trading practice (paper): 39 bars added. Dual Thrust k0.3 5 trades, 40% wins, $92.43; ORB-30 8 trades, 50% wins, $98.84; buy-and-hold $100.75 (15 days).
+
+## 2026-12-04 morning run (15:41Z)
+- Account ~$4.00 (cash $3.14). Kill switch on; gap rule off; no pending stock orders.
+- TTWO 228.21: test finished, nothing to do. SPCX 131.66 (target 161.05): hold, no orders. CHIP disabled.
+- Stock bot: no signals, not halted. Drawdown breaker still latched since Nov 20 (needs reset_drawdown). Not reset.
+- Dual Thrust paper: nothing opened/closed (opens QQQ 660.75, NVDA 140.03, AMD 464.72, PLTR 179.73).
+- Watchlab (paper): opened 10 (DOCU, S, VSXY, KR, ACN, CBRS, COHR, ARM, ALAB, CRDO), closed 5 (XP -7.9%, VERA +6.3%, ITUB -7.7%, SBS -6.8%, HUT -8.2% stop); ROKU unpriced. READY (paper only, not traded): options, gaps.
+- Options lab (paper): 0 opened, 7 closed today (-$4,203; three long-call stops incl. -$3,210). Total 137 closed, 37 wins, -$12,189; 18 open.
+- XRP paper $1.94 vs hold $1.24; meme paper: no trades.
+- Real orders placed: none.

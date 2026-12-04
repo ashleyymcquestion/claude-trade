@@ -85,7 +85,7 @@ gainers,WING,2026-11-02,168.88,694.43,up 12.8% today,closed,5,2026-11-09,172.91,
 gainers,ENPH,2026-11-02,28.64,694.43,up 11.3% today,closed,2,2026-11-04,33.44,694.66,target,0.0,0.0
 gainers,RIVN,2026-11-02,13.525,694.43,up 11.2% today,closed,5,2026-11-09,13.955,674.91,time,0.0,0.0
 options,BSX,2026-11-02,43.665,694.43,"options volume 8.4x normal, calls 57.6x puts",closed,5,2026-11-09,43.695,674.91,time,0.0,0.0
-minervini,ABBV,2026-11-02,288.32,694.43,"breakout from a tight range, up 43% in 6 months",open,22,,0.0,0.0,,0.0,0.0
+minervini,ABBV,2026-11-02,288.32,694.43,"breakout from a tight range, up 43% in 6 months",open,23,,0.0,0.0,,0.0,0.0
 minervini,XOM,2026-11-02,181.29,694.43,"breakout from a tight range, up 23% in 6 months",closed,4,2026-11-06,166.18,658.05,stop,0.0,0.0
 bnf,RDDT,2026-11-02,93.405,694.43,37% below its 25-day average,closed,15,2026-11-23,90.19,653.51,time,0.0,0.0
 bnf,INTC,2026-11-02,62.7525,694.43,35% below its 25-day average,closed,15,2026-11-23,58.2986,653.51,time,0.0,0.0
@@ -187,9 +187,9 @@ gainers,AXTI,2026-11-11,47.295,689.085,up 20.3% today,closed,1,2026-11-12,43.368
 gainers,NBIS,2026-11-11,156.1785,689.085,up 16.4% today,closed,1,2026-11-12,125.97,687.45,stop,0.0,0.0
 gainers,SNDK,2026-11-11,988.64,689.085,up 15.0% today,closed,2,2026-11-13,858.125,674.74,stop,0.0,0.0
 gainers,AAOI,2026-11-11,55.185,689.085,up 14.2% today,closed,2,2026-11-13,47.88,674.74,stop,0.0,0.0
-politicians,LOW,2026-11-11,228.4625,689.085,Rep. Ro Khanna bought equity 2026-10-07 (disclosed 2026-11-09),open,15,,0.0,0.0,,0.0,0.0
-politicians,PFE,2026-11-11,29.275,689.085,Rep. Ro Khanna bought equity 2026-10-07 (disclosed 2026-11-09),open,15,,0.0,0.0,,0.0,0.0
-politicians,SYK,2026-11-11,317.12,689.085,Rep. Ro Khanna bought equity 2026-10-13 (disclosed 2026-11-09),open,15,,0.0,0.0,,0.0,0.0
+politicians,LOW,2026-11-11,228.4625,689.085,Rep. Ro Khanna bought equity 2026-10-07 (disclosed 2026-11-09),open,16,,0.0,0.0,,0.0,0.0
+politicians,PFE,2026-11-11,29.275,689.085,Rep. Ro Khanna bought equity 2026-10-07 (disclosed 2026-11-09),open,16,,0.0,0.0,,0.0,0.0
+politicians,SYK,2026-11-11,317.12,689.085,Rep. Ro Khanna bought equity 2026-10-13 (disclosed 2026-11-09),open,16,,0.0,0.0,,0.0,0.0
 politicians,EWA,2026-11-11,29.295,689.085,Rep. Ro Khanna bought equity 2026-10-09 (disclosed 2026-11-09),closed,10,2026-11-25,26.86,609.6301,stop,0.0,0.0
 politicians,KLAC,2026-11-11,159.42,689.085,Rep. Ro Khanna bought equity 2026-10-13 (disclosed 2026-11-09),closed,3,2026-11-16,143.79,665.73,stop,0.0,0.0
 gaps,HGTY,2026-11-11,16.43,689.085,opened 6.6% below yesterday's close 16.92,closed,1,2026-11-12,15.98,687.171,end of day,16.92,0.0
@@ -233,9 +233,9 @@ stacked,TSN,2026-11-16,63.32,665.73,flagged by gainers + options,closed,5,2026-1
 gainers,AS,2026-11-17,31.35,651.12,up 7.7% today,closed,5,2026-11-24,29.985,634.2,time,0.0,0.0
 gainers,SNAP,2026-11-17,5.3901,651.12,up 5.9% today,closed,3,2026-11-20,4.865,626.85,stop,0.0,0.0
 gainers,TME,2026-11-17,9.345,651.12,up 5.2% today,closed,5,2026-11-24,9.085,634.2,time,0.0,0.0
-bnf,IREN,2026-11-17,15.605,651.12,33% below its 25-day average,open,11,,0.0,0.0,,0.0,0.0
-bnf,MSTR,2026-11-17,99.305,651.12,24% below its 25-day average,open,11,,0.0,0.0,,0.0,0.0
-bnf,NVDA,2026-11-17,151.25,651.12,22% below its 25-day average,open,11,,0.0,0.0,,0.0,0.0
+bnf,IREN,2026-11-17,15.605,651.12,33% below its 25-day average,open,12,,0.0,0.0,,0.0,0.0
+bnf,MSTR,2026-11-17,99.305,651.12,24% below its 25-day average,open,12,,0.0,0.0,,0.0,0.0
+bnf,NVDA,2026-11-17,151.25,651.12,22% below its 25-day average,open,12,,0.0,0.0,,0.0,0.0
 gaps,CPRI,2026-11-17,18.8,651.12,opened 7.4% below yesterday's close 20.54,closed,1,2026-11-17,18.985,654.4719,end of day,20.54,0.0
 gaps,JD,2026-11-17,25.97,651.12,opened 6.5% below yesterday's close 27.53,closed,1,2026-11-17,25.565,654.4719,end of day,27.53,0.0
 gaps,BILI,2026-11-17,12.07,651.12,opened 4.3% below yesterday's close 12.65,closed,1,2026-11-17,12.0,654.4719,end of day,12.65,0.0
@@ -246,9 +246,9 @@ gainers,NTSK,2026-11-18,22.755,656.14,up 9.1% today,closed,5,2026-11-25,24.43,60
 gainers,FSLY,2026-11-18,17.16,656.14,up 7.9% today,closed,2,2026-11-20,15.72,626.85,stop,0.0,0.0
 gainers,S,2026-11-18,22.705,656.14,up 7.4% today,closed,5,2026-11-25,22.57,609.6301,time,0.0,0.0
 gainers,TTWO,2026-11-18,218.27,656.14,up 7.0% today,closed,5,2026-11-25,221.11,609.6301,time,0.0,0.0
-bnf,NBIS,2026-11-18,104.57,656.14,30% below its 25-day average,open,10,,0.0,0.0,,0.0,0.0
+bnf,NBIS,2026-11-18,104.57,656.14,30% below its 25-day average,open,11,,0.0,0.0,,0.0,0.0
 bnf,USAR,2026-11-18,7.0,656.14,27% below its 25-day average,closed,9,2026-12-02,7.9555,663.705,back to average,0.0,0.0
-bnf,COIN,2026-11-18,111.955,656.14,24% below its 25-day average,open,10,,0.0,0.0,,0.0,0.0
+bnf,COIN,2026-11-18,111.955,656.14,24% below its 25-day average,open,11,,0.0,0.0,,0.0,0.0
 gaps,ARDT,2026-11-18,14.19,656.14,opened 22.6% below yesterday's close 17.76,closed,1,2026-11-18,14.305,658.93,end of day,17.76,0.0
 gaps,PRMB,2026-11-18,22.515,656.14,opened 9.0% below yesterday's close 24.25,closed,1,2026-11-18,22.905,658.93,end of day,24.25,0.0
 gaps,AAOI,2026-11-18,39.37,656.14,opened 8.6% below yesterday's close 45.23,closed,1,2026-11-18,40.875,658.93,end of day,45.2294,0.0
@@ -261,10 +261,10 @@ gainers,PDD,2026-11-19,86.02,659.82,up 11.1% today,closed,5,2026-11-27,89.47,645
 gainers,RBRK,2026-11-19,119.235,659.82,up 8.4% today,closed,1,2026-11-20,107.58,626.85,stop,0.0,0.0
 options,LLYVK,2026-11-19,106.55,659.82,"options volume 18.1x normal, calls 2.0x puts",closed,5,2026-11-27,108.57,645.291,time,0.0,0.0
 options,PACS,2026-11-19,42.94,659.82,"options volume 3.1x normal, calls 140.3x puts",closed,5,2026-11-27,45.51,645.291,time,0.0,0.0
-minervini,DIS,2026-11-19,121.67,659.82,"breakout from a tight range, up 18% in 6 months",open,9,,0.0,0.0,,0.0,0.0
-bnf,SMR,2026-11-19,3.805,659.82,25% below its 25-day average,open,9,,0.0,0.0,,0.0,0.0
-bnf,HOOD,2026-11-19,71.575,659.82,21% below its 25-day average,open,9,,0.0,0.0,,0.0,0.0
-bnf,SMCI,2026-11-19,24.79,659.82,20% below its 25-day average,open,9,,0.0,0.0,,0.0,0.0
+minervini,DIS,2026-11-19,121.67,659.82,"breakout from a tight range, up 18% in 6 months",open,10,,0.0,0.0,,0.0,0.0
+bnf,SMR,2026-11-19,3.805,659.82,25% below its 25-day average,open,10,,0.0,0.0,,0.0,0.0
+bnf,HOOD,2026-11-19,71.575,659.82,21% below its 25-day average,open,10,,0.0,0.0,,0.0,0.0
+bnf,SMCI,2026-11-19,24.79,659.82,20% below its 25-day average,open,10,,0.0,0.0,,0.0,0.0
 gaps,SA,2026-11-19,18.8957,659.82,opened 14.8% below yesterday's close 25.54,closed,1,2026-11-19,18.125,646.95,end of day,25.54,0.0
 gaps,SLS,2026-11-19,14.895,659.82,opened 14.1% below yesterday's close 17.95,closed,1,2026-11-19,14.825,646.95,end of day,17.945,0.0
 gaps,SNEX,2026-11-19,41.855,659.82,opened 9.1% below yesterday's close 53.84,closed,1,2026-11-19,40.225,646.95,end of day,53.835,0.0
@@ -273,8 +273,8 @@ gainers,GAP,2026-11-20,21.525,626.85,up 14.6% today,closed,5,2026-11-30,24.155,6
 gainers,CTSH,2026-11-20,59.75,626.85,up 6.1% today,closed,5,2026-11-30,62.948,656.46,time,0.0,0.0
 gainers,GIS,2026-11-20,36.205,626.85,up 5.0% today,closed,5,2026-11-30,34.335,656.46,time,0.0,0.0
 options,MTDR,2026-11-20,49.325,626.85,"options volume 5.9x normal, calls 534.3x puts",closed,5,2026-11-30,48.75,656.46,time,0.0,0.0
-bnf,ENPH,2026-11-20,21.23,626.85,22% below its 25-day average,open,8,,0.0,0.0,,0.0,0.0
-bnf,TWLO,2026-11-20,178.2901,626.85,21% below its 25-day average,open,8,,0.0,0.0,,0.0,0.0
+bnf,ENPH,2026-11-20,21.23,626.85,22% below its 25-day average,open,9,,0.0,0.0,,0.0,0.0
+bnf,TWLO,2026-11-20,178.2901,626.85,21% below its 25-day average,open,9,,0.0,0.0,,0.0,0.0
 gaps,SNDK,2026-11-20,80.59,626.85,opened 88.1% below yesterday's close 754.99,closed,1,2026-11-20,79.27,610.82,end of day,754.99,0.0
 gaps,SKM,2026-11-20,28.09,626.85,opened 9.1% below yesterday's close 31.70,closed,1,2026-11-20,27.23,610.82,end of day,31.7,0.0
 gaps,INTU,2026-11-20,288.32,626.85,opened 8.4% below yesterday's close 310.02,closed,1,2026-11-20,277.25,610.82,end of day,310.02,0.0
@@ -301,8 +301,8 @@ gainers,AMTM,2026-11-24,24.125,634.2,up 16.8% today,closed,5,2026-12-02,24.4,663
 gainers,COGT,2026-11-24,32.635,634.2,up 16.1% today,closed,4,2026-12-01,38.09,665.41,target,0.0,0.0
 gainers,DKS,2026-11-24,154.475,634.2,up 15.6% today,closed,5,2026-12-02,148.385,663.705,time,0.0,0.0
 gainers,INSM,2026-11-24,170.37,634.2,up 14.3% today,closed,5,2026-12-02,171.18,663.705,time,0.0,0.0
-bnf,NOW,2026-11-24,92.08,634.2,20% below its 25-day average,open,6,,0.0,0.0,,0.0,0.0
-bnf,DKNG,2026-11-24,16.355,634.2,20% below its 25-day average,open,6,,0.0,0.0,,0.0,0.0
+bnf,NOW,2026-11-24,92.08,634.2,20% below its 25-day average,open,7,,0.0,0.0,,0.0,0.0
+bnf,DKNG,2026-11-24,16.355,634.2,20% below its 25-day average,open,7,,0.0,0.0,,0.0,0.0
 gaps,ADI,2026-11-24,317.505,634.2,opened 13.3% below yesterday's close 378.92,closed,1,2026-11-24,315.78,635.5573,end of day,378.92,0.0
 gaps,SMTC,2026-11-24,87.07,634.2,opened 13.2% below yesterday's close 104.86,closed,1,2026-11-24,87.615,635.5573,end of day,104.86,0.0
 gaps,HPE,2026-11-24,40.501,634.2,opened 12.1% below yesterday's close 48.31,closed,1,2026-11-24,39.555,635.5573,end of day,48.3141,0.0
@@ -316,26 +316,26 @@ options,CCC,2026-11-25,7.735,609.6301,"options volume 7.3x normal, calls 2857.5x
 options,GE,2026-11-25,311.29,609.6301,"options volume 3.1x normal, calls 76.2x puts",closed,5,2026-12-03,339.14,669.52,time,0.0,0.0
 bnf,APLD,2026-11-25,11.35,609.6301,26% below its 25-day average,closed,5,2026-12-03,15.99,669.52,back to average,0.0,0.0
 bnf,MRVL,2026-11-25,120.39,609.6301,25% below its 25-day average,closed,5,2026-12-03,161.75,669.52,back to average,0.0,0.0
-bnf,ADI,2026-11-25,314.63,609.6301,20% below its 25-day average,open,5,,0.0,0.0,,0.0,0.0
+bnf,ADI,2026-11-25,314.63,609.6301,20% below its 25-day average,open,6,,0.0,0.0,,0.0,0.0
 gaps,NTNX,2026-11-25,44.485,609.6301,opened 16.2% below yesterday's close 54.61,closed,1,2026-11-25,46.325,630.281,end of day,54.61,0.0
 gaps,URBN,2026-11-25,75.62,609.6301,opened 9.7% below yesterday's close 85.65,closed,1,2026-11-25,76.43,630.281,end of day,85.65,0.0
 gaps,DELL,2026-11-25,270.16,609.6301,opened 9.2% below yesterday's close 294.58,closed,1,2026-11-25,291.67,630.281,end of day,294.58,0.0
 gaps,UMC,2026-11-25,12.33,609.6301,opened 8.9% below yesterday's close 13.39,closed,1,2026-11-25,12.995,630.281,end of day,13.395,0.0
 gaps,MU,2026-11-25,558.725,609.6301,opened 8.7% below yesterday's close 629.97,closed,1,2026-11-25,593.09,630.281,end of day,629.966,0.0
-gainers,XP,2026-11-27,17.285,645.291,up 20.1% today,open,4,,0.0,0.0,,0.0,0.0
-gainers,VERA,2026-11-27,33.5,645.291,up 13.6% today,open,4,,0.0,0.0,,0.0,0.0
+gainers,XP,2026-11-27,17.285,645.291,up 20.1% today,closed,5,2026-12-04,15.92,656.7801,time,0.0,0.0
+gainers,VERA,2026-11-27,33.5,645.291,up 13.6% today,closed,5,2026-12-04,35.62,656.7801,time,0.0,0.0
 gainers,SNDK,2026-11-27,83.0201,645.291,up 12.8% today,closed,4,2026-12-03,97.1086,669.52,target,0.0,0.0
-gainers,ITUB,2026-11-27,7.755,645.291,up 12.7% today,open,4,,0.0,0.0,,0.0,0.0
-gainers,SBS,2026-11-27,5.445,645.291,up 12.0% today,open,4,,0.0,0.0,,0.0,0.0
+gainers,ITUB,2026-11-27,7.755,645.291,up 12.7% today,closed,5,2026-12-04,7.1548,656.7801,time,0.0,0.0
+gainers,SBS,2026-11-27,5.445,645.291,up 12.0% today,closed,5,2026-12-04,5.075,656.7801,time,0.0,0.0
 gaps,VRTX,2026-11-27,526.74,645.291,opened 8.4% below yesterday's close 564.11,closed,1,2026-11-27,534.99,650.76,end of day,564.11,0.0
 gaps,ERO,2026-11-27,21.25,645.291,opened 3.5% below yesterday's close 22.36,closed,1,2026-11-27,21.66,650.76,end of day,22.36,0.0
 gaps,SONY,2026-11-27,27.945,645.291,opened 3.0% below yesterday's close 28.50,closed,1,2026-11-27,27.955,650.76,end of day,28.5,0.0
 gainers,SMMT,2026-11-30,19.21,656.46,up 80.7% today,closed,1,2026-12-01,22.88,665.41,target,0.0,0.0
-gainers,LIND,2026-11-30,40.38,656.46,up 24.3% today,open,3,,0.0,0.0,,0.0,0.0
-gainers,STX,2026-11-30,559.42,656.46,up 9.8% today,open,3,,0.0,0.0,,0.0,0.0
+gainers,LIND,2026-11-30,40.38,656.46,up 24.3% today,open,4,,0.0,0.0,,0.0,0.0
+gainers,STX,2026-11-30,559.42,656.46,up 9.8% today,open,4,,0.0,0.0,,0.0,0.0
 gainers,PANW,2026-11-30,402.56,656.46,up 9.8% today,closed,3,2026-12-03,472.27,669.52,target,0.0,0.0
-gainers,WDC,2026-11-30,318.9,656.46,up 9.2% today,open,3,,0.0,0.0,,0.0,0.0
-options,GXO,2026-11-30,56.89,656.46,"options volume 3.2x normal, calls 683.4x puts",open,3,,0.0,0.0,,0.0,0.0
+gainers,WDC,2026-11-30,318.9,656.46,up 9.2% today,open,4,,0.0,0.0,,0.0,0.0
+options,GXO,2026-11-30,56.89,656.46,"options volume 3.2x normal, calls 683.4x puts",open,4,,0.0,0.0,,0.0,0.0
 options,SIG,2026-11-30,112.84,656.46,"options volume 3.1x normal, calls 4.3x puts",closed,2,2026-12-02,103.04,663.705,stop,0.0,0.0
 gaps,KNTK,2026-11-30,56.505,656.46,opened 6.9% below yesterday's close 59.80,closed,1,2026-11-30,56.46,659.84,end of day,59.8,0.0
 gaps,MSTR,2026-11-30,79.895,656.46,opened 4.5% below yesterday's close 81.58,closed,1,2026-11-30,78.8295,659.84,end of day,81.58,0.0
@@ -343,38 +343,48 @@ gaps,HMY,2026-11-30,14.015,656.46,opened 4.3% below yesterday's close 14.62,clos
 gaps,SHOP,2026-11-30,135.06,656.46,opened 4.1% below yesterday's close 141.88,closed,1,2026-11-30,137.6,659.84,end of day,141.88,0.0
 gaps,SBSW,2026-11-30,8.165,656.46,opened 3.9% below yesterday's close 8.51,closed,1,2026-11-30,8.23,659.84,end of day,8.505,0.0
 gainers,CBRS,2026-12-01,127.06,665.41,up 27.6% today,closed,1,2026-12-02,115.735,663.705,stop,0.0,0.0
-gainers,BE,2026-12-01,224.8,665.41,up 16.8% today,open,2,,0.0,0.0,,0.0,0.0
-gainers,SLS,2026-12-01,16.7001,665.41,up 14.7% today,open,2,,0.0,0.0,,0.0,0.0
-gainers,HUT,2026-12-01,64.61,665.41,up 14.7% today,open,2,,0.0,0.0,,0.0,0.0
-gainers,CIFR,2026-12-01,7.235,665.41,up 14.5% today,open,2,,0.0,0.0,,0.0,0.0
-options,DLO,2026-12-01,12.63,665.41,"options volume 7.0x normal, calls 642.5x puts",open,2,,0.0,0.0,,0.0,0.0
-options,KHC,2026-12-01,25.235,665.41,"options volume 4.8x normal, calls 63.6x puts",open,2,,0.0,0.0,,0.0,0.0
+gainers,BE,2026-12-01,224.8,665.41,up 16.8% today,open,3,,0.0,0.0,,0.0,0.0
+gainers,SLS,2026-12-01,16.7001,665.41,up 14.7% today,open,3,,0.0,0.0,,0.0,0.0
+gainers,HUT,2026-12-01,64.61,665.41,up 14.7% today,closed,3,2026-12-04,59.305,656.7801,stop,0.0,0.0
+gainers,CIFR,2026-12-01,7.235,665.41,up 14.5% today,open,3,,0.0,0.0,,0.0,0.0
+options,DLO,2026-12-01,12.63,665.41,"options volume 7.0x normal, calls 642.5x puts",open,3,,0.0,0.0,,0.0,0.0
+options,KHC,2026-12-01,25.235,665.41,"options volume 4.8x normal, calls 63.6x puts",open,3,,0.0,0.0,,0.0,0.0
 gaps,PCVX,2026-12-01,50.705,665.41,opened 16.3% below yesterday's close 65.03,closed,1,2026-12-01,49.585,670.51,end of day,65.03,0.0
 gaps,RBRK,2026-12-01,101.9695,665.41,opened 15.5% below yesterday's close 116.86,closed,1,2026-12-01,100.58,670.51,end of day,116.86,0.0
 gaps,LFTO,2026-12-01,23.33,665.41,opened 6.0% below yesterday's close 24.78,closed,1,2026-12-01,24.08,670.51,end of day,24.78,0.0
 gaps,MWH,2026-12-01,26.825,665.41,opened 5.1% below yesterday's close 27.59,closed,1,2026-12-01,28.26,670.51,filled,27.59,0.0
 gaps,CPRT,2026-12-01,30.385,665.41,opened 5.1% below yesterday's close 31.99,closed,1,2026-12-01,30.455,670.51,end of day,31.99,0.0
-gainers,NWL,2026-12-02,6.9159,663.705,up 18.0% today,open,1,,0.0,0.0,,0.0,0.0
-gainers,LFTO,2026-12-02,26.64,663.705,up 11.1% today,open,1,,0.0,0.0,,0.0,0.0
-gainers,SMMT,2026-12-02,25.8817,663.705,up 10.2% today,open,1,,0.0,0.0,,0.0,0.0
-gainers,GTLB,2026-12-02,52.3701,663.705,up 10.1% today,open,1,,0.0,0.0,,0.0,0.0
-gainers,USAR,2026-12-02,7.9555,663.705,up 8.7% today,open,1,,0.0,0.0,,0.0,0.0
-options,MTDR,2026-12-02,52.05,663.705,"options volume 5.0x normal, calls 20109.0x puts",open,1,,0.0,0.0,,0.0,0.0
+gainers,NWL,2026-12-02,6.9159,663.705,up 18.0% today,open,2,,0.0,0.0,,0.0,0.0
+gainers,LFTO,2026-12-02,26.64,663.705,up 11.1% today,open,2,,0.0,0.0,,0.0,0.0
+gainers,SMMT,2026-12-02,25.8817,663.705,up 10.2% today,open,2,,0.0,0.0,,0.0,0.0
+gainers,GTLB,2026-12-02,52.3701,663.705,up 10.1% today,open,2,,0.0,0.0,,0.0,0.0
+gainers,USAR,2026-12-02,7.9555,663.705,up 8.7% today,open,2,,0.0,0.0,,0.0,0.0
+options,MTDR,2026-12-02,52.05,663.705,"options volume 5.0x normal, calls 20109.0x puts",open,2,,0.0,0.0,,0.0,0.0
 gaps,MDB,2026-12-02,282.3,663.705,opened 12.2% below yesterday's close 336.64,closed,1,2026-12-02,275.645,668.23,end of day,336.64,0.0
 gaps,ALAB,2026-12-02,197.995,663.705,opened 8.9% below yesterday's close 226.18,closed,1,2026-12-02,209.64,668.23,end of day,226.18,0.0
 gaps,CRDO,2026-12-02,108.15,663.705,opened 6.8% below yesterday's close 117.14,closed,1,2026-12-02,112.355,668.23,end of day,117.14,0.0
 gaps,NTAP,2026-12-02,169.08,663.705,opened 6.5% below yesterday's close 179.79,closed,1,2026-12-02,166.205,668.23,end of day,179.79,0.0
 gaps,M,2026-12-02,21.665,663.705,opened 6.0% below yesterday's close 24.79,closed,1,2026-12-02,20.975,668.23,end of day,24.79,0.0
-gainers,NTSK,2026-12-03,36.65,669.52,up 29.4% today,open,0,,0.0,0.0,,0.0,0.0
-gainers,LSCC,2026-12-03,152.85,669.52,up 25.4% today,open,0,,0.0,0.0,,0.0,0.0
-gainers,QNT,2026-12-03,53.2,669.52,up 20.9% today,open,0,,0.0,0.0,,0.0,0.0
-gainers,IONQ,2026-12-03,33.8,669.52,up 17.4% today,open,0,,0.0,0.0,,0.0,0.0
-gainers,PANW,2026-12-03,472.27,669.52,up 16.8% today,open,0,,0.0,0.0,,0.0,0.0
-options,GFS,2026-12-03,41.805,669.52,"options volume 3.8x normal, calls 6.9x puts",open,0,,0.0,0.0,,0.0,0.0
-options,IBM,2026-12-03,272.59,669.52,"options volume 3.3x normal, calls 6.5x puts",open,0,,0.0,0.0,,0.0,0.0
+gainers,NTSK,2026-12-03,36.65,669.52,up 29.4% today,open,1,,0.0,0.0,,0.0,0.0
+gainers,LSCC,2026-12-03,152.85,669.52,up 25.4% today,open,1,,0.0,0.0,,0.0,0.0
+gainers,QNT,2026-12-03,53.2,669.52,up 20.9% today,open,1,,0.0,0.0,,0.0,0.0
+gainers,IONQ,2026-12-03,33.8,669.52,up 17.4% today,open,1,,0.0,0.0,,0.0,0.0
+gainers,PANW,2026-12-03,472.27,669.52,up 16.8% today,open,1,,0.0,0.0,,0.0,0.0
+options,GFS,2026-12-03,41.805,669.52,"options volume 3.8x normal, calls 6.9x puts",open,1,,0.0,0.0,,0.0,0.0
+options,IBM,2026-12-03,272.59,669.52,"options volume 3.3x normal, calls 6.5x puts",open,1,,0.0,0.0,,0.0,0.0
 gaps,VSXY,2026-12-03,74.585,669.52,opened 18.7% below yesterday's close 96.57,closed,1,2026-12-03,70.0801,672.005,end of day,96.57,0.0
 gaps,DXCM,2026-12-03,72.49,669.52,opened 13.9% below yesterday's close 85.12,closed,1,2026-12-03,71.4,672.005,end of day,85.12,0.0
 gaps,MSTR,2026-12-03,73.358,669.52,opened 12.7% below yesterday's close 83.94,closed,1,2026-12-03,70.8599,672.005,end of day,83.94,0.0
 gaps,GLXY,2026-12-03,11.84,669.52,opened 11.3% below yesterday's close 12.45,closed,1,2026-12-03,11.79,672.005,end of day,12.45,0.0
 gaps,CRM,2026-12-03,173.865,669.52,opened 10.2% below yesterday's close 192.08,closed,1,2026-12-03,181.545,672.005,end of day,192.08,0.0
-stacked,IBM,2026-12-03,272.59,669.52,flagged by gainers + options,open,0,,0.0,0.0,,0.0,0.0
+stacked,IBM,2026-12-03,272.59,669.52,flagged by gainers + options,open,1,,0.0,0.0,,0.0,0.0
+gainers,DOCU,2026-12-04,90.0494,656.7801,up 17.4% today,open,0,,0.0,0.0,,0.0,0.0
+gainers,S,2026-12-04,29.77,656.7801,up 12.0% today,open,0,,0.0,0.0,,0.0,0.0
+gainers,VSXY,2026-12-04,76.875,656.7801,up 11.0% today,open,0,,0.0,0.0,,0.0,0.0
+gainers,KR,2026-12-04,71.858,656.7801,up 6.1% today,open,0,,0.0,0.0,,0.0,0.0
+gainers,ACN,2026-12-04,264.585,656.7801,up 6.0% today,open,0,,0.0,0.0,,0.0,0.0
+gaps,CBRS,2026-12-04,108.5,656.7801,opened 9.4% below yesterday's close 128.19,open,0,,0.0,0.0,,128.19,0.0
+gaps,COHR,2026-12-04,243.145,656.7801,opened 9.0% below yesterday's close 270.18,open,0,,0.0,0.0,,270.18,0.0
+gaps,ARM,2026-12-04,162.4833,656.7801,opened 8.4% below yesterday's close 179.82,open,0,,0.0,0.0,,179.82,0.0
+gaps,ALAB,2026-12-04,197.37,656.7801,opened 7.7% below yesterday's close 217.96,open,0,,0.0,0.0,,217.96,0.0
+gaps,CRDO,2026-12-04,102.73,656.7801,opened 7.7% below yesterday's close 113.61,open,0,,0.0,0.0,,113.61,0.0
