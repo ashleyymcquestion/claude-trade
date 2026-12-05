@@ -1551,3 +1551,9 @@
 - Gap paper (end of day): CBRS -2.0%, COHR +1.5%, ARM -1.2%, ALAB +1.0%, CRDO -0.9%. Gaps scoreboard 136 closed, 52.2% wins, ready_for_real_money (paper only, not traded).
 - Dual Thrust paper: nothing opened/closed.
 - Real orders placed: none.
+
+## 2026-12-04 evening run (04:41Z Dec 5)
+- Account $3.99 (cash $3.14). Kill switch on; gap off; no pending orders. Market closed: TTWO/SPCX planners print no orders.
+- TTWO close 232.49 (AH 228.67), test finished. SPCX close 132.02 (AH 130.75), holding, target 161.05.
+- TTWO day-trading practice (paper): no new trades today; DT k0.3 5 trades 40% wins $92.43; ORB-30 8 trades 50% wins $98.84; hold $102.19. 39 bars appended.
+- Real orders placed: none.
