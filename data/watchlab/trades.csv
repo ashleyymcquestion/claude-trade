@@ -395,8 +395,8 @@ gainers,SHOP,2026-12-07,154.75,645.67,up 9.2% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,FIGR,2026-12-07,28.29,645.67,up 7.4% today,open,0,,0.0,0.0,,0.0,0.0
 options,OLLI,2026-12-07,92.38,645.67,"options volume 4.7x normal, calls 4.1x puts",open,0,,0.0,0.0,,0.0,0.0
 minervini,DOCU,2026-12-07,91.875,645.67,"breakout from a tight range, up 87% in 6 months",open,0,,0.0,0.0,,0.0,0.0
-gaps,BHF,2026-12-07,35.38,645.67,opened 16.0% below yesterday's close 43.82,open,0,,0.0,0.0,,43.82,0.0
-gaps,TSLA,2026-12-07,368.34,645.67,opened 9.7% below yesterday's close 410.50,open,0,,0.0,0.0,,410.5,0.0
-gaps,SNDK,2026-12-07,92.75,645.67,opened 8.5% below yesterday's close 102.50,open,0,,0.0,0.0,,102.5,0.0
-gaps,VRT,2026-12-07,179.31,645.67,opened 7.5% below yesterday's close 191.48,open,0,,0.0,0.0,,191.48,0.0
-gaps,AXTI,2026-12-07,33.845,645.67,opened 7.2% below yesterday's close 36.72,open,0,,0.0,0.0,,36.72,0.0
+gaps,BHF,2026-12-07,35.38,645.67,opened 16.0% below yesterday's close 43.82,closed,1,2026-12-07,35.6,643.71,end of day,43.82,0.0
+gaps,TSLA,2026-12-07,368.34,645.67,opened 9.7% below yesterday's close 410.50,closed,1,2026-12-07,368.325,643.71,end of day,410.5,0.0
+gaps,SNDK,2026-12-07,92.75,645.67,opened 8.5% below yesterday's close 102.50,closed,1,2026-12-07,90.58,643.71,end of day,102.5,0.0
+gaps,VRT,2026-12-07,179.31,645.67,opened 7.5% below yesterday's close 191.48,closed,1,2026-12-07,174.2,643.71,end of day,191.48,0.0
+gaps,AXTI,2026-12-07,33.845,645.67,opened 7.2% below yesterday's close 36.72,closed,1,2026-12-07,33.595,643.71,end of day,36.72,0.0

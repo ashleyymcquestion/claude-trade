@@ -1590,3 +1590,9 @@
 - XRP paper: {"date": "2026-12-07", "xrp_price": 0.7968, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.2318}
 - Meme paper: {"day": "2026-12-06", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
 - Real orders placed: none.
+
+## 2026-12-07 12:41 PT midday run (Monday - market open)
+- Account $3.98 (-$0.01 vs Dec 6 $3.99; -$0.18 / -4.3% since $4.16). No real orders placed: TTWO planner says the test is finished; SPCX planner holds; CHIP disabled; crypto kill switch on; gap rule off; stock bot printed no orders (drawdown breaker 5.99% still needs reset_drawdown).
+- TTWO 232.31 (test finished, no shares). SPCX 129.04 (0.006519 sh ~$0.84, unrealized -$0.16; target 161.05). Cash $3.14 idle.
+- Gap paper: closed 5 at end of day (BHF +0.6%, TSLA 0.0%, AXTI -0.7%, SNDK -2.3%, VRT -2.9%); scoreboard 141 closed, 51.1% wins, ready_for_real_money true (reported only). Dual Thrust paper: 1 closed (-0.24%).
+- Real orders placed: none.
