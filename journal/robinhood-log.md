@@ -1602,3 +1602,12 @@
 - TTWO closed 232.03 (after-hours 232.20; test finished, no shares). SPCX closed 128.20, after-hours 129.94 (0.006519 sh ~$0.85, unrealized -$0.15; target 161.05). Cash $3.14 idle.
 - TTWO day-trading practice (paper): DT k0.3 6 trades 33% wins $90.34 (1 new losing trade today); ORB-30 8 trades 50% wins $98.84; hold $102.04. 39 bars appended.
 - Real orders placed: none.
+
+## 2026-12-08 morning run (7:41 AM PT, Tuesday - market open)
+- Account $3.99 ($3.9935; +$0.00 vs Dec 7 $3.99; -$0.17 / -4.1% since $4.16). No real orders placed: TTWO planner says the test is finished; SPCX planner holds at 130.91; CHIP disabled; crypto kill switch on; gap rule off; stock bot printed no signals (drawdown breaker 5.75% still needs reset_drawdown); Dual Thrust check opened/closed nothing.
+- TTWO 235.63 (test finished, no shares). SPCX 130.91 (0.006519 sh ~$0.85, unrealized -$0.15; target 161.05). Cash $3.14 idle.
+- Watchlab (paper): opened 10 (MANU, SAIL, CHTR, OKTA, DDOG gainers; COGT, LTH, TOL, T, ASO gaps); closed 5 (SLS -1.3% time, CIFR -11.8% stop, DLO -3.2% time, KHC +0.8% time, AGLT -9.7% stop); ROKU unpriced. Scoreboard says ready_for_real_money: options (32 closed, 56.2% wins) and gaps (141 closed, 51.1% wins) - reported only, not traded.
+- Options lab (paper): closed 4 today (net -$219: NVDA call -$65, QQQ put -$54, NWL call -$25, AGLT call -$75), opened 6 (SAIL/CHTR momentum calls, NVDA 2-day call, PLTR 2/5-day puts, NVDA 7-day put). Totals: 148 closed, 39 wins, -$14,160, 20 open.
+- XRP paper: {"date": "2026-12-08", "xrp_price": 0.7851, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.2138}
+- Meme paper: {"day": "2026-12-07", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+- Real orders placed: none.
