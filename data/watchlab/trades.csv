@@ -405,8 +405,8 @@ gainers,SAIL,2026-12-08,26.23,645.2691,up 11.3% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,CHTR,2026-12-08,176.53,645.2691,up 10.3% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,OKTA,2026-12-08,229.1466,645.2691,up 9.8% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,DDOG,2026-12-08,191.335,645.2691,up 9.6% today,open,0,,0.0,0.0,,0.0,0.0
-gaps,COGT,2026-12-08,26.2,645.2691,opened 31.7% below yesterday's close 38.49,open,0,,0.0,0.0,,38.49,0.0
-gaps,LTH,2026-12-08,47.055,645.2691,opened 6.3% below yesterday's close 49.42,open,0,,0.0,0.0,,49.42,0.0
-gaps,TOL,2026-12-08,138.65,645.2691,opened 4.9% below yesterday's close 144.85,open,0,,0.0,0.0,,144.85,0.0
-gaps,T,2026-12-08,22.145,645.2691,opened 4.9% below yesterday's close 23.00,open,0,,0.0,0.0,,22.995,0.0
-gaps,ASO,2026-12-08,58.345,645.2691,opened 4.8% below yesterday's close 62.06,open,0,,0.0,0.0,,62.06,0.0
+gaps,COGT,2026-12-08,26.2,645.2691,opened 31.7% below yesterday's close 38.49,closed,1,2026-12-08,25.89,650.23,end of day,38.49,0.0
+gaps,LTH,2026-12-08,47.055,645.2691,opened 6.3% below yesterday's close 49.42,closed,1,2026-12-08,47.65,650.23,end of day,49.42,0.0
+gaps,TOL,2026-12-08,138.65,645.2691,opened 4.9% below yesterday's close 144.85,closed,1,2026-12-08,136.83,650.23,end of day,144.85,0.0
+gaps,T,2026-12-08,22.145,645.2691,opened 4.9% below yesterday's close 23.00,closed,1,2026-12-08,22.875,650.23,end of day,22.995,0.0
+gaps,ASO,2026-12-08,58.345,645.2691,opened 4.8% below yesterday's close 62.06,closed,1,2026-12-08,59.71,650.23,end of day,62.06,0.0
