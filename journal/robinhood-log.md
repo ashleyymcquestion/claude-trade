@@ -1617,3 +1617,9 @@
 - TTWO 238.03 (test finished, no shares). SPCX 135.60 (0.006519 sh ~$0.88, unrealized -$0.12; target 161.05). Cash $3.14 idle.
 - Gap paper: closed 5 at end of day (T +3.3%, ASO +2.3%, LTH +1.3%, COGT -1.2%, TOL -1.3%); scoreboard 146 closed, 51.4% wins, ready_for_real_money true (reported only). Dual Thrust paper: nothing opened or closed.
 - Real orders placed: none.
+
+## 2026-12-08 evening run (8:41 PM PT, Tuesday - after close)
+- Account $4.00 ($4.005; +$0.01 vs Dec 7 $3.99; -$0.16 / -3.8% since $4.16). No real orders: TTWO/SPCX planners say market closed; crypto kill switch on; gap rule off; CHIP disabled.
+- TTWO closed 237.24 (after-hours 235.92; test finished, no shares). SPCX closed 135.125, after-hours 132.68 (0.006519 sh ~$0.86, unrealized -$0.14; target 161.05). Cash $3.14 idle.
+- TTWO day-trading practice (paper): DT k0.3 7 trades 43% wins $90.43 (today +0.10%); ORB-30 9 trades 44% wins $98.49 (today -0.35%); hold $104.25. 39 bars appended.
+- Real orders placed: none.
