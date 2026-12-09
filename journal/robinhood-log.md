@@ -1623,3 +1623,11 @@
 - TTWO closed 237.24 (after-hours 235.92; test finished, no shares). SPCX closed 135.125, after-hours 132.68 (0.006519 sh ~$0.86, unrealized -$0.14; target 161.05). Cash $3.14 idle.
 - TTWO day-trading practice (paper): DT k0.3 7 trades 43% wins $90.43 (today +0.10%); ORB-30 9 trades 44% wins $98.49 (today -0.35%); hold $104.25. 39 bars appended.
 - Real orders placed: none.
+
+## 2026-12-09 morning run
+- Account $4.04 (cash $3.14); +$0.05 vs yesterday, −$0.12 (−2.8%) since start. Kill switch on, gap rule off, CHIP disabled; DT check found nothing.
+- TTWO 241.82, test finished (no shares). SPCX 138.56 (0.006519 sh ≈ $0.90, ≈ −$0.10; target 161.05). Stock bot: no signals or orders; drawdown breaker 4.57% still active (needs reset_drawdown, not reset).
+- Watchlab (paper): opened 17, closed 11 (MOD +29.3% target; MSTR −29.4%, NVDA −12.2%, FIGR −10.9%, IREN −10.0% among losers). ROKU unpriced. READY for real money (paper only, not traded): options 33 closed 54.5%, gaps 146 closed 51.4%.
+- Options lab (paper): opened 3 (VOYA call, NVDA 185C, QQQ 450P), closed 6 for +$1,483 (GE call +$1,735 target). Totals 154 closed, 40 wins, −$12,677; 17 open.
+- XRP paper $1.94 vs hold $1.28 (XRP 0.8257, weight 0). Meme paper: no trades.
+- Real orders placed: none.
