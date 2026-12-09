@@ -421,9 +421,9 @@ options,CHWY,2026-12-09,26.24,653.45,"options volume 4.3x normal, calls 2.1x put
 bnf,MSTR,2026-12-09,70.135,653.45,34% below its 25-day average,open,0,,0.0,0.0,,0.0,0.0
 bnf,LCID,2026-12-09,2.54,653.45,20% below its 25-day average,open,0,,0.0,0.0,,0.0,0.0
 bnf,IREN,2026-12-09,14.045,653.45,20% below its 25-day average,open,0,,0.0,0.0,,0.0,0.0
-gaps,ORA,2026-12-09,82.545,653.45,opened 7.5% below yesterday's close 90.63,open,0,,0.0,0.0,,90.63,0.0
-gaps,SAIL,2026-12-09,23.9299,653.45,opened 6.5% below yesterday's close 26.17,open,0,,0.0,0.0,,26.17,0.0
-gaps,NTSK,2026-12-09,34.82,653.45,opened 5.4% below yesterday's close 37.23,open,0,,0.0,0.0,,37.23,0.0
-gaps,NET,2026-12-09,360.3302,653.45,opened 4.5% below yesterday's close 375.90,open,0,,0.0,0.0,,375.9,0.0
-gaps,FRO,2026-12-09,49.74,653.45,opened 4.2% below yesterday's close 51.61,open,0,,0.0,0.0,,51.61,0.0
+gaps,ORA,2026-12-09,82.545,653.45,opened 7.5% below yesterday's close 90.63,closed,1,2026-12-09,81.195,645.85,end of day,90.63,0.0
+gaps,SAIL,2026-12-09,23.9299,653.45,opened 6.5% below yesterday's close 26.17,closed,1,2026-12-09,23.98,645.85,end of day,26.17,0.0
+gaps,NTSK,2026-12-09,34.82,653.45,opened 5.4% below yesterday's close 37.23,closed,1,2026-12-09,34.06,645.85,end of day,37.23,0.0
+gaps,NET,2026-12-09,360.3302,653.45,opened 4.5% below yesterday's close 375.90,closed,1,2026-12-09,347.56,645.85,end of day,375.9,0.0
+gaps,FRO,2026-12-09,49.74,653.45,opened 4.2% below yesterday's close 51.61,closed,1,2026-12-09,48.54,645.85,end of day,51.61,0.0
 stacked,CHWY,2026-12-09,26.24,653.45,flagged by gainers + options,open,0,,0.0,0.0,,0.0,0.0

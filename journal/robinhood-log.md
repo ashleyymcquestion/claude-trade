@@ -1631,3 +1631,10 @@
 - Options lab (paper): opened 3 (VOYA call, NVDA 185C, QQQ 450P), closed 6 for +$1,483 (GE call +$1,735 target). Totals 154 closed, 40 wins, −$12,677; 17 open.
 - XRP paper $1.94 vs hold $1.28 (XRP 0.8257, weight 0). Meme paper: no trades.
 - Real orders placed: none.
+
+## 2026-12-09 midday run
+- Account $4.03 (cash $3.14, SPCX $0.89). Kill switch on (crypto paused), gap rule off, CHIP disabled.
+- TTWO 240.75, test finished (no shares). SPCX 137.18 (0.006519 sh ≈ $0.89, ≈ −$0.11; target 161.05, holding).
+- Stock bot: no signals or orders; drawdown breaker still active (4.81%, needs reset_drawdown, not reset).
+- Paper: DT check opened nothing. Gap paper closed 5 at end of day (ORA −1.6%, SAIL +0.2%, NTSK −2.2%, NET −3.5%, FRO −2.4%); gaps 151 closed, 50.3% wins, still ready_for_real_money (reported, not traded).
+- Real orders placed: none.
