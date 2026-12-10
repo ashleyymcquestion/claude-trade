@@ -1638,3 +1638,9 @@
 - Stock bot: no signals or orders; drawdown breaker still active (4.81%, needs reset_drawdown, not reset).
 - Paper: DT check opened nothing. Gap paper closed 5 at end of day (ORA −1.6%, SAIL +0.2%, NTSK −2.2%, NET −3.5%, FRO −2.4%); gaps 151 closed, 50.3% wins, still ready_for_real_money (reported, not traded).
 - Real orders placed: none.
+
+## 2026-12-09 evening run
+- Account $4.04 (cash $3.14, SPCX $0.90). Market closed; kill switch on, gap rule off, CHIP disabled. TTWO/SPCX planners: market closed, no orders.
+- TTWO 240.51 close (238.27 after hours), test finished (no shares). SPCX 137.98 close (≈ −$0.10 vs $1.00 cost; target 161.05).
+- TTWO day-trading practice (paper): Dec 9 added. Dual Thrust −1.06% today, 8 trades, 37.5% wins, $89.47; ORB-30 −1.07% today, 10 trades, 40% wins, $97.43; buy-and-hold $105.72 (19 days).
+- Real orders placed: none.
