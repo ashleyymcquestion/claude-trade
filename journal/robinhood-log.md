@@ -1653,3 +1653,11 @@
 - Options lab (paper): opened 7, closed 5 for −$1,042 (ANF call −$660 stop, VOYA call −$285 stop). Totals 159 closed, 40 wins, −$13,719; 19 open.
 - XRP paper $1.94 vs hold $1.24 (XRP 0.8007, weight 0). Meme paper: no trades.
 - Real orders placed: none.
+
+## 2026-12-10 midday run
+- Account $4.05 (cash $3.14, SPCX 0.006519 sh @ 139.66). Kill switch on; gap rule disabled.
+- TTWO: test finished, no orders (TTWO 226.23). SPCX: holding, target 161.05. CHIP: disabled in the ledger.
+- Stock bot: no orders; drawdown breaker still active since Nov 20 (4.33%, needs reset_drawdown) — not reset.
+- Dual Thrust paper: no new trades (0 open, 1 closed).
+- Gap paper: closed BIRK, SYM, CIEN, SBSW, FIG at end of day (all down 1.8–3.4%); scoreboard 156 closed, 48.7% win rate, no longer ready_for_real_money.
+- No real orders placed. No errors.

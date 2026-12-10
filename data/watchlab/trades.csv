@@ -431,8 +431,8 @@ gainers,PL,2026-12-10,13.015,645.47,up 10.1% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,SKYD,2026-12-10,6.985,645.47,up 8.3% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,XPEV,2026-12-10,8.515,645.47,up 6.8% today,open,0,,0.0,0.0,,0.0,0.0
 options,KHC,2026-12-10,24.415,645.47,"options volume 4.8x normal, calls 62.9x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,BIRK,2026-12-10,25.6,645.47,opened 15.8% below yesterday's close 32.48,open,0,,0.0,0.0,,32.485,0.0
-gaps,SYM,2026-12-10,33.1286,645.47,opened 6.6% below yesterday's close 35.59,open,0,,0.0,0.0,,35.59,0.0
-gaps,CIEN,2026-12-10,237.5459,645.47,opened 6.5% below yesterday's close 264.23,open,0,,0.0,0.0,,264.23,0.0
-gaps,SBSW,2026-12-10,8.21,645.47,opened 5.8% below yesterday's close 9.02,open,0,,0.0,0.0,,9.015,0.0
-gaps,FIG,2026-12-10,16.015,645.47,opened 5.7% below yesterday's close 17.08,open,0,,0.0,0.0,,17.08,0.0
+gaps,BIRK,2026-12-10,25.6,645.47,opened 15.8% below yesterday's close 32.48,closed,1,2026-12-10,24.915,635.731,end of day,32.485,0.0
+gaps,SYM,2026-12-10,33.1286,645.47,opened 6.6% below yesterday's close 35.59,closed,1,2026-12-10,32.02,635.731,end of day,35.59,0.0
+gaps,CIEN,2026-12-10,237.5459,645.47,opened 6.5% below yesterday's close 264.23,closed,1,2026-12-10,231.73,635.731,end of day,264.23,0.0
+gaps,SBSW,2026-12-10,8.21,645.47,opened 5.8% below yesterday's close 9.02,closed,1,2026-12-10,8.065,635.731,end of day,9.015,0.0
+gaps,FIG,2026-12-10,16.015,645.47,opened 5.7% below yesterday's close 17.08,closed,1,2026-12-10,15.615,635.731,end of day,17.08,0.0
