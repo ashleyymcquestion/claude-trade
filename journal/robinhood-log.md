@@ -1661,3 +1661,9 @@
 - Dual Thrust paper: no new trades (0 open, 1 closed).
 - Gap paper: closed BIRK, SYM, CIEN, SBSW, FIG at end of day (all down 1.8–3.4%); scoreboard 156 closed, 48.7% win rate, no longer ready_for_real_money.
 - No real orders placed. No errors.
+
+## 2026-12-10 evening run
+- Account $4.03 (cash $3.14, SPCX 0.006519 sh @ 136.78 after hours; closed 139.17). Kill switch on; gap rule disabled; no stock orders pending.
+- TTWO: test finished, market closed, no orders (TTWO closed 225.90, 224.66 after hours). SPCX: market closed, holding toward 161.05. CHIP: disabled.
+- TTWO day-trading practice (paper): 39 bars added for Dec 10, no new trade. Dual Thrust 8 trades, 37.5% wins, $89.47; ORB-30 10 trades, 40% wins, $97.43; hold $99.30.
+- No real orders placed. No errors.
