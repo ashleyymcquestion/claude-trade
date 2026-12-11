@@ -1676,3 +1676,11 @@
 - Options lab (paper): opened 5 (ALK/UAL/LUV calls, NVDA 170C, PLTR 130P), closed 3 for +$2,315 (MOD call +$2,870 target, FROG −$440 expiring, PL −$115 stop). Totals 162 closed, 41 wins, −$11,404; 21 open.
 - XRP paper: target weight 0, paper value $1.94 vs hold $1.19. Meme paper: no trades.
 - No real orders placed. No errors.
+
+## 2026-12-11 midday run
+- Account $4.06 (cash $3.14, SPCX 0.006519 sh @ 140.61). Kill switch on; gap rule disabled.
+- TTWO: test finished, no orders (TTWO 232.06). SPCX: holding, target 161.05. CHIP: disabled in the ledger.
+- Stock bot: no orders; drawdown breaker still active since Nov 20 (4.18%, needs reset_drawdown) — not reset.
+- Dual Thrust paper: no new trades (0 open, 1 closed).
+- Gap paper: closed GME −7.4%, PL +4.3%, DELL −2.5%, CRGY −1.9%, APA −0.1% at end of day; scoreboard 161 closed, 47.8% win rate, not ready.
+- No real orders placed. No errors.

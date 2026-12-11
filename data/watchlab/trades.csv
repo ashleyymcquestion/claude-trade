@@ -442,8 +442,8 @@ gainers,LUV,2026-12-11,44.82,637.71,up 9.5% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,AAL,2026-12-11,12.9301,637.71,up 9.4% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,LI,2026-12-11,11.4903,637.71,up 7.9% today,open,0,,0.0,0.0,,0.0,0.0
 bnf,SMR,2026-12-11,2.785,637.71,30% below its 25-day average,open,0,,0.0,0.0,,0.0,0.0
-gaps,GME,2026-12-11,22.8965,637.71,opened 14.1% below yesterday's close 25.21,open,0,,0.0,0.0,,25.21,0.0
-gaps,PL,2026-12-11,11.265,637.71,opened 10.7% below yesterday's close 12.41,open,0,,0.0,0.0,,12.41,0.0
-gaps,DELL,2026-12-11,307.25,637.71,opened 8.4% below yesterday's close 329.90,open,0,,0.0,0.0,,329.9,0.0
-gaps,CRGY,2026-12-11,9.555,637.71,opened 5.9% below yesterday's close 10.32,open,0,,0.0,0.0,,10.32,0.0
-gaps,APA,2026-12-11,40.285,637.71,opened 5.9% below yesterday's close 43.57,open,0,,0.0,0.0,,43.57,0.0
+gaps,GME,2026-12-11,22.8965,637.71,opened 14.1% below yesterday's close 25.21,closed,1,2026-12-11,21.21,640.88,end of day,25.21,0.0
+gaps,PL,2026-12-11,11.265,637.71,opened 10.7% below yesterday's close 12.41,closed,1,2026-12-11,11.745,640.88,end of day,12.41,0.0
+gaps,DELL,2026-12-11,307.25,637.71,opened 8.4% below yesterday's close 329.90,closed,1,2026-12-11,299.7,640.88,end of day,329.9,0.0
+gaps,CRGY,2026-12-11,9.555,637.71,opened 5.9% below yesterday's close 10.32,closed,1,2026-12-11,9.37,640.88,end of day,10.32,0.0
+gaps,APA,2026-12-11,40.285,637.71,opened 5.9% below yesterday's close 43.57,closed,1,2026-12-11,40.26,640.88,end of day,43.57,0.0
