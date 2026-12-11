@@ -2170,11 +2170,13 @@
   "ev": 371.72,
   "max_profit": 13417.0,
   "max_loss": 1100.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-11",
+  "exit_reason": "expiring",
+  "pnl": -440.0,
+  "ret": -0.4,
+  "exit_value": 6.6,
+  "underlying_exit": 105.1
  },
  {
   "id": "f2428002",
@@ -4859,11 +4861,13 @@
   "ev": 1082.24,
   "max_profit": 26151.0,
   "max_loss": 2850.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-11",
+  "exit_reason": "target",
+  "pnl": 2870.0,
+  "ret": 1.007,
+  "exit_value": 57.2,
+  "underlying_exit": 253.54
  },
  {
   "id": "b86cf20f",
@@ -5308,11 +5312,13 @@
   "ev": -11.04,
   "max_profit": 1772.0,
   "max_loss": 170.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-11",
+  "exit_reason": "stop",
+  "pnl": -115.0,
+  "ret": -0.6765,
+  "exit_value": 0.55,
+  "underlying_exit": 11.305
  },
  {
   "id": "fa6c7b58",
@@ -5482,6 +5488,151 @@
   "ev": -4.38,
   "max_profit": 7793.0,
   "max_loss": 86.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "64ef080c",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "ALK",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "af56511b-fe27-4a7b-8559-ef5589f683b8",
+    "type": "call",
+    "action": "buy",
+    "strike": 40.0,
+    "entry": 2.95
+   }
+  ],
+  "net_debit": 2.95,
+  "opened": "2026-12-11",
+  "underlying_entry": 39.87,
+  "vol": 0.7601,
+  "pop": 0.3379,
+  "ev": 79.7,
+  "max_profit": 5673.0,
+  "max_loss": 295.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "05f43318",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "UAL",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "37e612bb-0e93-49c5-bc0f-8576d68a53b8",
+    "type": "call",
+    "action": "buy",
+    "strike": 115.0,
+    "entry": 6.1
+   }
+  ],
+  "net_debit": 6.1,
+  "opened": "2026-12-11",
+  "underlying_entry": 112.515,
+  "vol": 0.6472,
+  "pop": 0.3267,
+  "ev": 197.57,
+  "max_profit": 16021.0,
+  "max_loss": 610.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "0ed504f6",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "LUV",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "5f1af353-a538-4e95-a215-50d13d6a4d14",
+    "type": "call",
+    "action": "buy",
+    "strike": 45.0,
+    "entry": 2.33
+   }
+  ],
+  "net_debit": 2.33,
+  "opened": "2026-12-11",
+  "underlying_entry": 44.75,
+  "vol": 0.5198,
+  "pop": 0.3424,
+  "ev": 50.5,
+  "max_profit": 6453.0,
+  "max_loss": 233.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "a1bff932",
+  "strategy": "budget/call-2d",
+  "structure": "call_nearest",
+  "underlying": "NVDA",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "f8d89caf-74c2-4df7-9deb-5fab74d8b9df",
+    "type": "call",
+    "action": "buy",
+    "strike": 170.0,
+    "entry": 0.81
+   }
+  ],
+  "net_debit": 0.81,
+  "opened": "2026-12-11",
+  "underlying_entry": 125.47,
+  "vol": 1.0836,
+  "pop": 0.1405,
+  "ev": 409.06,
+  "max_profit": 14289.0,
+  "max_loss": 81.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "902a9051",
+  "strategy": "budget/put-2d",
+  "structure": "put_nearest",
+  "underlying": "PLTR",
+  "expiration": "2027-01-15",
+  "legs": [
+   {
+    "instrument_id": "111b4636-9cf6-4429-a441-31a297f0c9c0",
+    "type": "put",
+    "action": "buy",
+    "strike": 130.0,
+    "entry": 0.96
+   }
+  ],
+  "net_debit": 0.96,
+  "opened": "2026-12-11",
+  "underlying_entry": 177.72,
+  "vol": 0.6783,
+  "pop": 0.0746,
+  "ev": -5.43,
+  "max_profit": 7572.0,
+  "max_loss": 96.0,
   "status": "open",
   "closed": "",
   "exit_reason": "",

@@ -1667,3 +1667,12 @@
 - TTWO: test finished, market closed, no orders (TTWO closed 225.90, 224.66 after hours). SPCX: market closed, holding toward 161.05. CHIP: disabled.
 - TTWO day-trading practice (paper): 39 bars added for Dec 10, no new trade. Dual Thrust 8 trades, 37.5% wins, $89.47; ORB-30 10 trades, 40% wins, $97.43; hold $99.30.
 - No real orders placed. No errors.
+
+## 2026-12-11 morning run
+- Account $4.06 (cash $3.14); +$0.01 vs yesterday, −$0.10 (−2.3%) since start. Kill switch on (crypto paused), gap rule off, CHIP disabled; DT check found nothing.
+- TTWO 229.06 (+1.4% today), test finished (no shares). SPCX 141.51 (0.006519 sh ≈ $0.92, ≈ −$0.08; target 161.05, holding).
+- Stock bot: no signals or orders; drawdown breaker still active (4.04%, needs reset_drawdown, not reset).
+- Watchlab (paper): opened 11 (ALK, UAL, LUV, AAL, LI gainers; SMR bnf; GME, PL, DELL, CRGY, APA gaps), closed 12 (best LCID +17.5%, S +7.3%; worst SMR −26.8% time, PL −13.5% stop, SMCI −12.6%). ROKU unpriced. READY for real money (paper only, not traded): options 36 closed 52.8%.
+- Options lab (paper): opened 5 (ALK/UAL/LUV calls, NVDA 170C, PLTR 130P), closed 3 for +$2,315 (MOD call +$2,870 target, FROG −$440 expiring, PL −$115 stop). Totals 162 closed, 41 wins, −$11,404; 21 open.
+- XRP paper: target weight 0, paper value $1.94 vs hold $1.19. Meme paper: no trades.
+- No real orders placed. No errors.
