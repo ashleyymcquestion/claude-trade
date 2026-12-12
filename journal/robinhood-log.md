@@ -1684,3 +1684,9 @@
 - Dual Thrust paper: no new trades (0 open, 1 closed).
 - Gap paper: closed GME −7.4%, PL +4.3%, DELL −2.5%, CRGY −1.9%, APA −0.1% at end of day; scoreboard 161 closed, 47.8% win rate, not ready.
 - No real orders placed. No errors.
+
+## 2026-12-11 evening run
+- Account $4.08 (cash $3.14, SPCX 0.006519 sh @ 144.56 after hours; closed 144.88). Kill switch on; gap rule disabled; no stock orders pending.
+- TTWO: test finished, market closed, no orders (TTWO closed 231.93, 232.40 after hours). SPCX: market closed, holding toward 161.05. CHIP: disabled.
+- TTWO day-trading practice (paper): 39 bars added for Dec 11. Dual Thrust traded −0.26% (9 trades, 33.3% wins, $89.24); ORB-30 traded +1.82% (11 trades, 45.5% wins, $99.21); hold $101.95.
+- No real orders placed. No errors.
