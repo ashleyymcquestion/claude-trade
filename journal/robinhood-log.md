@@ -1722,3 +1722,7 @@
 - Watchlab: all 5 Robinhood scans returned 0 rows (unexpected - e.g. SKYD +11.6%, TWLO +4.5% didn't show; possible scanner outage). Politician + swing feeds ran; 7 opened, 4 closed. Options source still ready_for_real_money (37 closed, 54.1% win) - reported only, not traded.
 - Options lab: 0 opened, 5 closed (NVDA/QQQ budget puts expired by time, LUV call stopped; -$246). Totals 167 closed, 41 wins, -$11,650; 16 open.
 - XRP paper $1.94 (hold $1.20); meme backtest no trades.
+
+## 2026-12-14 12:41 PT midday run
+- Account $4.10 (+$0.04 vs Dec 11 row; -$0.06 / -1.5% since $4.16). No real orders: TTWO test finished (TTWO 212.82, down 8% today); SPCX holding at 147.07 (target 161.05, no stop); CHIP disabled; crypto kill switch on; gap rule off; no pending stock orders.
+- Stock bot: no orders; PLTR entry blocked by drawdown breaker (3.18%, needs reset_drawdown). Dual Thrust: nothing opened.
