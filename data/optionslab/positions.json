@@ -4985,11 +4985,13 @@
   "ev": 124.66,
   "max_profit": 4490.0,
   "max_loss": 80.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-14",
+  "exit_reason": "held 5 days",
+  "pnl": -40.0,
+  "ret": -0.5,
+  "exit_value": 0.4,
+  "underlying_exit": 128.0801
  },
  {
   "id": "5974f773",
@@ -5014,11 +5016,13 @@
   "ev": -60.16,
   "max_profit": 25563.0,
   "max_loss": 71.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-14",
+  "exit_reason": "held 5 days",
+  "pnl": -31.0,
+  "ret": -0.4366,
+  "exit_value": 0.4,
+  "underlying_exit": 647.04
  },
  {
   "id": "d4f9f96f",
@@ -5430,11 +5434,13 @@
   "ev": 177.56,
   "max_profit": 5058.0,
   "max_loss": 94.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-14",
+  "exit_reason": "held 2 days",
+  "pnl": -40.0,
+  "ret": -0.4255,
+  "exit_value": 0.54,
+  "underlying_exit": 128.0801
  },
  {
   "id": "3eed0a63",
@@ -5459,11 +5465,13 @@
   "ev": -50.06,
   "max_profit": 25568.0,
   "max_loss": 56.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-14",
+  "exit_reason": "held 2 days",
+  "pnl": -16.0,
+  "ret": -0.2857,
+  "exit_value": 0.4,
+  "underlying_exit": 647.04
  },
  {
   "id": "c27f08b0",
@@ -5575,11 +5583,13 @@
   "ev": 50.5,
   "max_profit": 6453.0,
   "max_loss": 233.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-14",
+  "exit_reason": "stop",
+  "pnl": -119.0,
+  "ret": -0.5107,
+  "exit_value": 1.14,
+  "underlying_exit": 42.95
  },
  {
   "id": "a1bff932",

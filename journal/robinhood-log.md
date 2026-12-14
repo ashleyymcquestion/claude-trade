@@ -1714,3 +1714,11 @@
 
 ## 2026-12-13 20:41 PT evening run (Sunday - market closed)
 - Account $4.08 (-$0.00 today; -$0.08 / -1.9% since $4.16). No real orders: TTWO/SPCX planners say market closed; CHIP disabled; crypto kill switch on; gap rule off; no pending stock orders. No TTWO practice (not a trading day). TTWO test finished (last 231.93); SPCX marked 144.15 (target 161.05).
+
+## 2026-12-14 morning run (7:41 AM PT, Monday)
+- Account $4.10 (+$0.04 vs Dec 11 row; -$0.06 / -1.4% since $4.16). Cash $3.14, SPCX 0.006519 sh worth $0.96 (cost $1.00, unrealized -$0.04).
+- No real orders. TTWO: test finished, planner "nothing to do" (TTWO 223.48). SPCX: holding at 147.42, target 161.05, no stop. CHIP disabled. Crypto kill switch on. Gap rule off (no gap needs).
+- Stock bot: no orders; PLTR trend entry signal blocked by drawdown breaker (active since Nov 20, current drawdown 3.13%, needs reset_drawdown). Dual Thrust check: nothing opened.
+- Watchlab: all 5 Robinhood scans returned 0 rows (unexpected - e.g. SKYD +11.6%, TWLO +4.5% didn't show; possible scanner outage). Politician + swing feeds ran; 7 opened, 4 closed. Options source still ready_for_real_money (37 closed, 54.1% win) - reported only, not traded.
+- Options lab: 0 opened, 5 closed (NVDA/QQQ budget puts expired by time, LUV call stopped; -$246). Totals 167 closed, 41 wins, -$11,650; 16 open.
+- XRP paper $1.94 (hold $1.20); meme backtest no trades.
