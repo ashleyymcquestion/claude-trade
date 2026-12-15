@@ -399,3 +399,7 @@ Paper trading (config.coinbase.toml, COINBASE.md).
 - Leftover sell proposals (not placed, need a yes): ALGO $3.41.
 - Futures paper test: $937.55 (-6.2%), holds flat.
 - Note: weekly daily candles (Sundays only) came from Coinbase's public market-data API; bid/ask (now needs product_type=SPOT) and balance came from the connector. ALGO fell back below its 10-week average, so the sell proposal is back.
+
+## 2026-12-14 (4:09 PM PT, daily paper run)
+- Paper: btc_trend $4.87 (-2.5%, holds cash), momentum $4.89 (-2.3%, holds cash).
+- Futures paper test: $937.55 (-6.2%), holds flat.
