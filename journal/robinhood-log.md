@@ -1726,3 +1726,7 @@
 ## 2026-12-14 12:41 PT midday run
 - Account $4.10 (+$0.04 vs Dec 11 row; -$0.06 / -1.5% since $4.16). No real orders: TTWO test finished (TTWO 212.82, down 8% today); SPCX holding at 147.07 (target 161.05, no stop); CHIP disabled; crypto kill switch on; gap rule off; no pending stock orders.
 - Stock bot: no orders; PLTR entry blocked by drawdown breaker (3.18%, needs reset_drawdown). Dual Thrust: nothing opened.
+
+## 2026-12-14 20:41 PT evening run
+- Account $4.09 (+$0.03 vs Dec 11 row; -$0.07 / -1.6% since $4.16). No real orders: planners say market closed; CHIP disabled; crypto kill switch on; gap rule off; no pending stock orders. SPCX 0.006519 sh worth $0.95 (cost $1.00).
+- TTWO day-trading practice (39 bars added, TTWO closed ~210.07, -9.4%): no new trades today. Dual Thrust 9 trades, 33.3% win, $89.24; ORB-30 11 trades, 45.5% win, $99.21; hold $92.34.
