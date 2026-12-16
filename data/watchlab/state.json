@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15",
+ "last_run": "2026-12-16",
  "seen_politician_trades": [
   "Rep. Cleo Fields|AAPL|EQUITY|BUY|2026-05-13|2026-06-04",
   "Rep. Cleo Fields|AAPL|EQUITY|BUY|2026-05-14|2026-06-04",
@@ -45,6 +45,8 @@
   "Rep. Josh Gottheimer|IFNNY|EQUITY|BUY|2026-04-12|2026-05-20",
   "Rep. Josh Gottheimer|LITE|EQUITY|BUY|2026-05-21|2026-06-04",
   "Rep. Josh Gottheimer|MCD|EQUITY|SELL|2026-09-25|2026-10-08",
+  "Rep. Josh Gottheimer|MSFT|EQUITY|BUY|2026-11-11|2026-12-15",
+  "Rep. Josh Gottheimer|MSFT|EQUITY|SELL|2026-11-11|2026-12-15",
   "Rep. Josh Gottheimer|NICE|EQUITY|BUY|2026-07-19|2026-08-11",
   "Rep. Josh Gottheimer|NTDOY|EQUITY|SELL|2026-06-16|2026-07-08",
   "Rep. Josh Gottheimer|NVZMY|EQUITY|SELL|2026-05-31|2026-07-08",
