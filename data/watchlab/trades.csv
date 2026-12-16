@@ -469,8 +469,8 @@ gainers,JBL,2026-12-16,271.45,631.3503,up 14.3% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,ORKA,2026-12-16,120.25,631.3503,up 14.2% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,FRVO,2026-12-16,15.3503,631.3503,up 13.7% today,open,0,,0.0,0.0,,0.0,0.0
 politicians,MSFT,2026-12-16,419.59,631.3503,Rep. Josh Gottheimer bought equity 2026-11-11 (disclosed 2026-12-15),open,0,,0.0,0.0,,0.0,0.0
-gaps,PRAX,2026-12-16,358.01,631.3503,opened 16.0% below yesterday's close 388.65,open,0,,0.0,0.0,,388.65,0.0
-gaps,AG,2026-12-16,10.1319,631.3503,opened 10.2% below yesterday's close 11.77,open,0,,0.0,0.0,,11.765,0.0
-gaps,NHP,2026-12-16,16.21,631.3503,opened 3.9% below yesterday's close 16.35,open,0,,0.0,0.0,,16.35,0.0
-gaps,TTD,2026-12-16,13.9,631.3503,opened 3.7% below yesterday's close 14.16,open,0,,0.0,0.0,,14.16,0.0
-gaps,UNH,2026-12-16,337.51,631.3503,opened 3.5% below yesterday's close 337.73,open,0,,0.0,0.0,,337.73,0.0
+gaps,PRAX,2026-12-16,358.01,631.3503,opened 16.0% below yesterday's close 388.65,closed,1,2026-12-16,359.345,640.91,end of day,388.65,0.0
+gaps,AG,2026-12-16,10.1319,631.3503,opened 10.2% below yesterday's close 11.77,closed,1,2026-12-16,10.5499,640.91,end of day,11.765,0.0
+gaps,NHP,2026-12-16,16.21,631.3503,opened 3.9% below yesterday's close 16.35,closed,1,2026-12-16,16.46,640.91,filled,16.35,0.0
+gaps,TTD,2026-12-16,13.9,631.3503,opened 3.7% below yesterday's close 14.16,closed,1,2026-12-16,14.3799,640.91,filled,14.16,0.0
+gaps,UNH,2026-12-16,337.51,631.3503,opened 3.5% below yesterday's close 337.73,closed,1,2026-12-16,339.51,640.91,filled,337.73,0.0

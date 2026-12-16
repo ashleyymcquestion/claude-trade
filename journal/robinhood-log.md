@@ -1758,3 +1758,9 @@
 - Watchlab (paper): 11 opened, 8 closed, 1 unpriced; options source ready_for_real_money (38 closed, 52.6% win) - report only, not traded.
 - Options lab (paper): 3 opened, 3 closed (-$1,300, all momentum-call stops); now 174 closed, 41 wins, -$13,763, 18 open.
 - XRP paper: weight 0, paper $1.94 vs hold $1.12. Meme paper: no trades.
+
+## 2026-12-16 midday (Wed)
+- Account $4.11 (cash 3.14; SPCX 0.006519 sh @ 148.27). No real orders placed. Crypto paused (kill_switch = true); gap rule off; no pending stock orders.
+- TTWO 201.85: test finished, nothing to do. SPCX: hold at 148.27, target $161.05. CHIP: disabled.
+- Stock bot: no orders, no signals; drawdown breaker still active (3.00%, needs reset_drawdown). Dual Thrust check: nothing opened/closed.
+- Gap watch (paper) closed PRAX +0.37%, AG +4.13%, NHP +1.54%, TTD +3.45%, UNH +0.59%; gaps source 169 closed, 48.5% win, not ready.
