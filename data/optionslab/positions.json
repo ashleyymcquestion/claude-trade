@@ -5204,11 +5204,13 @@
   "ev": 102.69,
   "max_profit": 4491.0,
   "max_loss": 89.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-17",
+  "exit_reason": "held 7 days",
+  "pnl": -63.0,
+  "ret": -0.7079,
+  "exit_value": 0.26,
+  "underlying_exit": 133.49
  },
  {
   "id": "7a9c06f2",
@@ -5353,11 +5355,13 @@
   "ev": 1.74,
   "max_profit": 997.0,
   "max_loss": 47.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-17",
+  "exit_reason": "target",
+  "pnl": 62.0,
+  "ret": 1.3191,
+  "exit_value": 1.09,
+  "underlying_exit": 8.2
  },
  {
   "id": "565eddfa",
@@ -5411,11 +5415,13 @@
   "ev": 420.12,
   "max_profit": 14482.0,
   "max_loss": 84.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-17",
+  "exit_reason": "held 5 days",
+  "pnl": -21.0,
+  "ret": -0.25,
+  "exit_value": 0.63,
+  "underlying_exit": 133.49
  },
  {
   "id": "ebdde2a8",
@@ -5744,11 +5750,13 @@
   "ev": 149.46,
   "max_profit": 4806.0,
   "max_loss": 68.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-17",
+  "exit_reason": "held 2 days",
+  "pnl": -42.0,
+  "ret": -0.6176,
+  "exit_value": 0.26,
+  "underlying_exit": 133.49
  },
  {
   "id": "59eceeaf",
@@ -5773,11 +5781,13 @@
   "ev": -51.83,
   "max_profit": 25962.0,
   "max_loss": 57.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-17",
+  "exit_reason": "held 2 days",
+  "pnl": -33.0,
+  "ret": -0.5789,
+  "exit_value": 0.24,
+  "underlying_exit": 658.52
  },
  {
   "id": "76747e2b",
@@ -5860,11 +5870,13 @@
   "ev": 412.47,
   "max_profit": 14344.0,
   "max_loss": 81.0,
-  "status": "open",
-  "closed": "",
-  "exit_reason": "",
-  "pnl": 0.0,
-  "ret": 0.0
+  "status": "closed",
+  "closed": "2026-12-17",
+  "exit_reason": "doubled",
+  "pnl": 142.0,
+  "ret": 1.7531,
+  "exit_value": 2.23,
+  "underlying_exit": 133.49
  },
  {
   "id": "d4e2d6b9",
@@ -5918,6 +5930,93 @@
   "ev": -21.82,
   "max_profit": 8016.0,
   "max_loss": 99.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "132ae86f",
+  "strategy": "follow_flow/call",
+  "structure": "long_call",
+  "underlying": "KHC",
+  "expiration": "2027-01-22",
+  "legs": [
+   {
+    "instrument_id": "f4c2b08c-1cff-4228-9174-30917c63d8d2",
+    "type": "call",
+    "action": "buy",
+    "strike": 23.5,
+    "entry": 0.79
+   }
+  ],
+  "net_debit": 0.79,
+  "opened": "2026-12-17",
+  "underlying_entry": 23.065,
+  "vol": 0.2987,
+  "pop": 0.2856,
+  "ev": -9.49,
+  "max_profit": 3338.0,
+  "max_loss": 79.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "cc670f84",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "MRNA",
+  "expiration": "2027-01-22",
+  "legs": [
+   {
+    "instrument_id": "587bf6a6-3db8-4ca6-ae0c-60baf8f7fcce",
+    "type": "call",
+    "action": "buy",
+    "strike": 280.0,
+    "entry": 32.2
+   }
+  ],
+  "net_debit": 32.2,
+  "opened": "2026-12-17",
+  "underlying_entry": 276.6919,
+  "vol": 0.9706,
+  "pop": 0.2946,
+  "ev": -11.27,
+  "max_profit": 37953.0,
+  "max_loss": 3220.0,
+  "status": "open",
+  "closed": "",
+  "exit_reason": "",
+  "pnl": 0.0,
+  "ret": 0.0
+ },
+ {
+  "id": "964eeff2",
+  "strategy": "momentum_calls/call",
+  "structure": "long_call",
+  "underlying": "CIFR",
+  "expiration": "2027-01-22",
+  "legs": [
+   {
+    "instrument_id": "cd02d753-e5d5-4373-a516-4778c6c38d56",
+    "type": "call",
+    "action": "buy",
+    "strike": 8.0,
+    "entry": 1.12
+   }
+  ],
+  "net_debit": 1.12,
+  "opened": "2026-12-17",
+  "underlying_entry": 7.675,
+  "vol": 1.3638,
+  "pop": 0.2705,
+  "ev": 4.6,
+  "max_profit": 1007.0,
+  "max_loss": 112.0,
   "status": "open",
   "closed": "",
   "exit_reason": "",

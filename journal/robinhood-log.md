@@ -1769,3 +1769,12 @@
 - Account $4.11 (cash 3.14; SPCX 0.006519 sh, close 147.13). No real orders; market closed. Crypto paused (kill_switch = true); gap rule off; CHIP disabled; no pending stock orders.
 - TTWO close 201.70 (test finished). SPCX hold, target $161.05.
 - TTWO day-trading practice (paper, 39 bars added): no new trades today. Dual Thrust 9 trades / 33.3% / $89.24; ORB-30 11 / 45.5% / $99.21; hold $88.66.
+
+## 2026-12-17 morning (Thu)
+- Account $4.12 (cash 3.14; SPCX 0.006519 sh @ 150.16). No real orders placed. Crypto paused (kill_switch = true); gap rule off; no pending stock orders.
+- TTWO 202.98: test finished, nothing to do. SPCX: hold, target $161.05. CHIP: disabled in ledger.
+- Stock bot: no orders; trend:PLTR:enter skipped by drawdown breaker (2.71%, needs reset_drawdown); not halted. Dual Thrust check: nothing opened/closed.
+- Scans: 62 gainers (GEV, LITE, STX, AMD, MRNA +25%, KMX, CIFR...); options CARR, KHC; momentum MRNA; gaps LEN; relvol empty.
+- Watchlab (paper): 7 opened, 10 closed, 1 unpriced; options source ready_for_real_money (39 closed, 51.3% win) - report only, not traded.
+- Options lab (paper): 3 opened (KHC, MRNA, CIFR calls), 6 closed (+$45); now 180 closed, 43 wins, -$13,718, 15 open.
+- XRP paper: weight 0, paper $1.94 vs hold $1.19. Meme paper: no trades.
