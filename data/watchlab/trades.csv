@@ -480,4 +480,4 @@ gainers,KMX,2026-12-17,56.41,658.49,up 14.1% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,AGLT,2026-12-17,11.64,658.49,up 13.2% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,ASTS,2026-12-17,25.7103,658.49,up 11.7% today,open,0,,0.0,0.0,,0.0,0.0
 options,KHC,2026-12-17,23.0615,658.49,"options volume 4.7x normal, calls 67.3x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,LEN,2026-12-17,66.875,658.49,opened 7.3% below yesterday's close 69.85,open,0,,0.0,0.0,,69.85,0.0
+gaps,LEN,2026-12-17,66.875,658.49,opened 7.3% below yesterday's close 69.85,closed,1,2026-12-17,66.285,665.48,end of day,69.85,0.0
