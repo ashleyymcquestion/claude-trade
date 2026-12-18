@@ -481,14 +481,14 @@ gainers,AGLT,2026-12-17,11.64,658.49,up 13.2% today,open,1,,0.0,0.0,,0.0,0.0
 gainers,ASTS,2026-12-17,25.7103,658.49,up 11.7% today,open,1,,0.0,0.0,,0.0,0.0
 options,KHC,2026-12-17,23.0615,658.49,"options volume 4.7x normal, calls 67.3x puts",open,1,,0.0,0.0,,0.0,0.0
 gaps,LEN,2026-12-17,66.875,658.49,opened 7.3% below yesterday's close 69.85,closed,1,2026-12-17,66.285,665.48,end of day,69.85,0.0
-dual_thrust,PLTR,2026-12-18,204.41,669.48,204.41 >= open 195.51 + 0.5 x 4-day range 9.85,open,0,,0.0,0.0,,0.0,190.585
+dual_thrust,PLTR,2026-12-18,204.41,669.48,204.41 >= open 195.51 + 0.5 x 4-day range 9.85,closed,1,2026-12-18,204.04,676.72,end of day,0.0,190.585
 gainers,BB,2026-12-18,13.33,670.11,up 13.8% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,QNT,2026-12-18,65.14,670.11,up 11.8% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,RGTI,2026-12-18,12.4079,670.11,up 10.3% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,TENB,2026-12-18,57.86,670.11,up 9.1% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,NTSK,2026-12-18,39.25,670.11,up 8.9% today,open,0,,0.0,0.0,,0.0,0.0
-gaps,SNDK,2026-12-18,86.63,670.11,opened 7.7% below yesterday's close 96.58,open,0,,0.0,0.0,,96.58,0.0
-gaps,MU,2026-12-18,768.31,670.11,opened 7.5% below yesterday's close 862.48,open,0,,0.0,0.0,,862.475,0.0
-gaps,MSTR,2026-12-18,56.91,670.11,opened 5.7% below yesterday's close 58.79,open,0,,0.0,0.0,,58.79,0.0
-gaps,SKHY,2026-12-18,128.16,670.11,opened 5.5% below yesterday's close 136.84,open,0,,0.0,0.0,,136.84,0.0
-gaps,VIPS,2026-12-18,11.365,670.11,opened 5.0% below yesterday's close 11.87,open,0,,0.0,0.0,,11.87,0.0
+gaps,SNDK,2026-12-18,86.63,670.11,opened 7.7% below yesterday's close 96.58,closed,1,2026-12-18,90.94,676.72,end of day,96.58,0.0
+gaps,MU,2026-12-18,768.31,670.11,opened 7.5% below yesterday's close 862.48,closed,1,2026-12-18,804.005,676.72,end of day,862.475,0.0
+gaps,MSTR,2026-12-18,56.91,670.11,opened 5.7% below yesterday's close 58.79,closed,1,2026-12-18,58.7101,676.72,end of day,58.79,0.0
+gaps,SKHY,2026-12-18,128.16,670.11,opened 5.5% below yesterday's close 136.84,closed,1,2026-12-18,131.08,676.72,end of day,136.84,0.0
+gaps,VIPS,2026-12-18,11.365,670.11,opened 5.0% below yesterday's close 11.87,closed,1,2026-12-18,11.505,676.72,end of day,11.87,0.0
