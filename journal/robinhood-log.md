@@ -1804,3 +1804,8 @@
 - TTWO 210.23: test finished, nothing to do. SPCX: hold at 152.26, target $161.05. CHIP: disabled.
 - Stock bot: no orders; trend:PLTR:enter skipped by drawdown breaker (2.44%, needs reset_drawdown); not halted.
 - Gap watch (paper) closed 5 at end of day, all up: SNDK +5.0%, MU +4.6%, MSTR +3.2%, SKHY +2.3%, VIPS +1.2%; gaps source 175 closed, 49.7% win, not ready. Dual Thrust (paper) closed PLTR -0.2% (2 closed, 0 wins).
+
+## 2026-12-18 evening (Fri)
+- Account $4.15 (cash 3.14; SPCX 0.006519 sh, close 153.98). No real orders; market closed. Crypto paused (kill_switch = true); gap rule off; CHIP disabled; no pending stock orders.
+- TTWO close 210.11 (test finished). SPCX hold, target $161.05.
+- TTWO day-trading practice (paper, 39 bars added): ORB-30 took one trade today, +0.96%. Dual Thrust 9 trades / 33.3% / $89.24; ORB-30 13 / 53.8% / $101.52; hold $92.36.
