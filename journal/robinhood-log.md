@@ -1842,3 +1842,9 @@
 - Options lab: opened 15, closed 2 (XPEV call +$90, PLTR put -$72). Totals 187 closed, 44 wins, -$16,218; 25 open.
 - XRP paper: {"date": "2026-12-21", "xrp_price": 0.7477, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1559}
 - Meme paper: {"day": "2026-12-20", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-12-21 midday run (Monday)
+- Account $4.13 (cash 3.14; SPCX 0.006519 sh at 151.75 = $0.99, cost $1.00, unrealized -$0.01; target 161.05). No real orders: crypto kill switch on; gap rule off; CHIP disabled; no pending stock orders; stock plan printed no orders (trend:PLTR:enter skipped by drawdown breaker, 2.44%).
+- TTWO test finished (no shares; last 209.99).
+- Gap watch (paper) closed 3 at end of day: VKTX 29.99->28.12 (-6.2%), TECK 50.93->50.19 (-1.4%), ALAB 222.87->219.78 (-1.4%). Scoreboard 178 closed, 48.9% win, not ready.
+- Dual Thrust (paper): nothing opened or closed; 2 closed, 0 wins, not ready.

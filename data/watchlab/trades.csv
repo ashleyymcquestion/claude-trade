@@ -497,6 +497,6 @@ gainers,ONDS,2026-12-21,5.15,676.138,up 10.0% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,AGLT,2026-12-21,14.6541,676.138,up 9.5% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,HSAI,2026-12-21,17.47,676.138,up 9.3% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,XPEV,2026-12-21,10.16,676.138,up 8.7% today,open,0,,0.0,0.0,,0.0,0.0
-gaps,VKTX,2026-12-21,29.9935,676.138,opened 16.2% below yesterday's close 38.77,open,0,,0.0,0.0,,38.77,0.0
-gaps,TECK,2026-12-21,50.925,676.138,opened 5.0% below yesterday's close 52.75,open,0,,0.0,0.0,,52.75,0.0
-gaps,ALAB,2026-12-21,222.865,676.138,opened 4.1% below yesterday's close 240.67,open,0,,0.0,0.0,,240.67,0.0
+gaps,VKTX,2026-12-21,29.9935,676.138,opened 16.2% below yesterday's close 38.77,closed,1,2026-12-21,28.12,676.49,end of day,38.77,0.0
+gaps,TECK,2026-12-21,50.925,676.138,opened 5.0% below yesterday's close 52.75,closed,1,2026-12-21,50.19,676.49,end of day,52.75,0.0
+gaps,ALAB,2026-12-21,222.865,676.138,opened 4.1% below yesterday's close 240.67,closed,1,2026-12-21,219.78,676.49,end of day,240.67,0.0
