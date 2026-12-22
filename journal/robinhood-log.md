@@ -1860,3 +1860,9 @@
 - Options lab: opened 2 (RIOT 17C, MP 41C, Jan 22), closed 6 (SNDK call -$670, ASTS call -$230, CIFR call -$91, NVDA put -$57, QQQ puts -$42/-$13). Scoreboard by idea: 190 closed, ~41 wins, -$18,984; 21 open.
 - XRP paper: {"date": "2026-12-22", "xrp_price": 0.7452, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.152}
 - Meme paper: {"day": "2026-12-21", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-12-22 midday run (Tuesday)
+- Account $4.12 (-$0.01 vs Dec 21 $4.13; -$0.04 / -1.0% since $4.16). Cash 3.14; SPCX 0.006519 sh at 150.34 (~$0.98, cost $1.00, unrealized -$0.02; target 161.05). No real orders: crypto kill switch on; gap rule off; CHIP disabled; no pending stock orders; stock plan printed no orders (trend:PLTR:enter skipped by drawdown breaker, 2.68%).
+- TTWO test finished (no shares; last 211.58).
+- Gap watch (paper) closed 5 at end of day: COHR +0.3%, AXTI -0.9%, SNDK +0.6%, ALAB +0.1%, LRCX +0.4%. Scoreboard 183 closed, 49.7% win, not ready.
+- Dual Thrust (paper): nothing opened or closed; 2 closed, 0 wins, not ready.

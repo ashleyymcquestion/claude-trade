@@ -503,8 +503,8 @@ gaps,ALAB,2026-12-21,222.865,676.138,opened 4.1% below yesterday's close 240.67,
 gainers,MP,2026-12-22,40.3219,667.4,up 12.5% today,open,0,,0.0,0.0,,0.0,0.0
 options,NI,2026-12-22,43.02,667.4,"options volume 23.9x normal, calls 2683.5x puts",open,0,,0.0,0.0,,0.0,0.0
 options,RIOT,2026-12-22,17.0,667.4,"options volume 4.1x normal, calls 51.9x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,COHR,2026-12-22,246.195,667.4,opened 9.9% below yesterday's close 284.40,open,0,,0.0,0.0,,284.4,0.0
-gaps,AXTI,2026-12-22,34.83,667.4,opened 7.8% below yesterday's close 40.70,open,0,,0.0,0.0,,40.7,0.0
-gaps,SNDK,2026-12-22,85.705,667.4,opened 7.2% below yesterday's close 91.84,open,0,,0.0,0.0,,91.845,0.0
-gaps,ALAB,2026-12-22,207.755,667.4,opened 7.1% below yesterday's close 224.49,open,0,,0.0,0.0,,224.49,0.0
-gaps,LRCX,2026-12-22,178.4699,667.4,opened 6.9% below yesterday's close 191.20,open,0,,0.0,0.0,,191.2,0.0
+gaps,COHR,2026-12-22,246.195,667.4,opened 9.9% below yesterday's close 284.40,closed,1,2026-12-22,246.87,668.2119,end of day,284.4,0.0
+gaps,AXTI,2026-12-22,34.83,667.4,opened 7.8% below yesterday's close 40.70,closed,1,2026-12-22,34.53,668.2119,end of day,40.7,0.0
+gaps,SNDK,2026-12-22,85.705,667.4,opened 7.2% below yesterday's close 91.84,closed,1,2026-12-22,86.24,668.2119,end of day,91.845,0.0
+gaps,ALAB,2026-12-22,207.755,667.4,opened 7.1% below yesterday's close 224.49,closed,1,2026-12-22,207.855,668.2119,end of day,224.49,0.0
+gaps,LRCX,2026-12-22,178.4699,667.4,opened 6.9% below yesterday's close 191.20,closed,1,2026-12-22,179.16,668.2119,end of day,191.2,0.0
