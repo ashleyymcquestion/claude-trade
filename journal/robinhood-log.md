@@ -1866,3 +1866,9 @@
 - TTWO test finished (no shares; last 211.58).
 - Gap watch (paper) closed 5 at end of day: COHR +0.3%, AXTI -0.9%, SNDK +0.6%, ALAB +0.1%, LRCX +0.4%. Scoreboard 183 closed, 49.7% win, not ready.
 - Dual Thrust (paper): nothing opened or closed; 2 closed, 0 wins, not ready.
+
+## 2026-12-22 evening run (Tuesday)
+- Account $4.13 (+$0.00 vs Dec 21 $4.13; -$0.03 / -0.7% since $4.16). Cash 3.14; SPCX 0.006519 sh, close 150.32 (~$0.99, cost $1.00, unrealized -$0.01; target 161.05). No real orders: TTWO/SPCX planners say market closed; crypto kill switch on; gap rule off; CHIP disabled; no pending stock orders; stock plan: market closed.
+- Daily-bar fetch included an interpolated (gap-fill) Dec 22 bar repeating Dec 21 prices; dropped it before rh-stock-plan so it was not merged into data/bars/.
+- TTWO test finished (no shares; close 212.27).
+- TTWO day-trading practice (paper): 39 bars added. Dual Thrust k0.3 no trade today (10 trades, 30% win, value 87.83); ORB-30 +0.42% today (15 trades, 53% win, value 100.01); buy-and-hold 93.31 over 28 days.
