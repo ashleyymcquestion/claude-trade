@@ -3002,10 +3002,11 @@ timestamp,open,high,low,close,volume,source
 2026-12-08T00:00:00Z,130.77,132.93,128.75,129.86,232232348.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-22T15:42Z
 2026-12-09T00:00:00Z,129.96,134.39,128.76,132.82,274628607.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-22T15:42Z
 2026-12-10T00:00:00Z,130.735,132.89,125.08,125.57,269217179.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-22T15:42Z
-2026-12-11T00:00:00Z,125.345,128.92,123.88,127.53,273731713.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T04:41Z
-2026-12-14T00:00:00Z,127.31,129.67,123.54,123.62,213387707.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T04:41Z
-2026-12-15T00:00:00Z,123.14,123.565,119.11,119.22,304348375.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-22T15:42Z
+2026-12-11T00:00:00Z,125.345,128.92,123.88,127.53,273731713.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T15:42Z
+2026-12-14T00:00:00Z,127.31,129.67,123.54,123.62,213387707.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T15:42Z
+2026-12-15T00:00:00Z,123.14,123.565,119.11,119.22,304348375.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T15:42Z
 2026-12-16T00:00:00Z,121.57,124.44,118.25,123.28,313009179.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T04:41Z
-2026-12-17T00:00:00Z,130.405,138.46,130.35,137.77,391140005.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T04:41Z
-2026-12-18T00:00:00Z,137.685,141.715,134.57,141.22,380979974.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-22T04:42Z
+2026-12-17T00:00:00Z,130.405,138.46,130.35,137.77,391140005.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T15:42Z
+2026-12-18T00:00:00Z,137.685,141.715,134.57,141.22,380979974.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T15:42Z
 2026-12-21T00:00:00Z,145.02,145.93,140.19,141.44,239768316.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T04:41Z
+2026-12-22T00:00:00Z,134.895,136.45,133.89,134.93,206977735.0,robinhood get_equity_historicals interval=day bounds=regular adjustment=split fetched=2026-12-23T15:42Z

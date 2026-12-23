@@ -1872,3 +1872,10 @@
 - Daily-bar fetch included an interpolated (gap-fill) Dec 22 bar repeating Dec 21 prices; dropped it before rh-stock-plan so it was not merged into data/bars/.
 - TTWO test finished (no shares; close 212.27).
 - TTWO day-trading practice (paper): 39 bars added. Dual Thrust k0.3 no trade today (10 trades, 30% win, value 87.83); ORB-30 +0.42% today (15 trades, 53% win, value 100.01); buy-and-hold 93.31 over 28 days.
+
+## 2026-12-23 morning run (Wednesday)
+- Account $4.18 (+$0.07 vs Dec 22 $4.11; +$0.02 / +0.5% since $4.16). Cash 3.14; SPCX 0.006519 sh at 159.43 (~$1.04, cost $1.00; target 161.05). No real orders: crypto kill switch on; gap rule off; CHIP disabled; TTWO test finished (last 211.73); SPCX holding; Dual Thrust opened nothing; stock plan printed no orders (trend:PLTR:enter skipped by drawdown breaker active since 2026-11-20); no pending stock orders.
+- Watchlab: opened 5 (gainers ALM, ANT, SPCX; gaps ASX, PBR.A); closed 4 (XENE -3.9% time, ALKS +2.7% time, ORKA -0.9% time, RGTI -12.5% stop). ROKU unpriced. Options source still READY_FOR_REAL_MONEY (39 closed, 51.3%) - reported only, not traded.
+- Options lab: opened 3 (ANT 155C, SPCX 160C, NVDA 110P, Jan 22), closed 7 (RGTI call -$106 stop, PLTR put -$87, QQQ call -$49, NVDA call -$45, PLTR call -$34, PLTR put -$23, NVDA put +$34). Scoreboard by idea: 197 closed, ~42 wins, -$19,294; 17 open. QQQ instruments fetched by strike (full chain list too long).
+- XRP paper: {"date": "2026-12-23", "xrp_price": 0.7567, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1698}
+- Meme paper: {"day": "2026-12-22", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
