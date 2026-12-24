@@ -1887,3 +1887,12 @@
 - Account $4.15 (+$0.04 vs Dec 22 row $4.11; -$0.01 / -0.2% since $4.16). Cash 3.14; SPCX 0.006519 sh, close 154.91 / after-hours 155.61 (~$1.01, cost $1.00, unrealized +$0.01; target 161.05). No real orders: TTWO/SPCX planners say market closed; crypto kill switch on; gap rule off; CHIP disabled; no open stock orders; stock plan printed no orders (drawdown breaker active since 2026-11-20, current drawdown 1.97%).
 - TTWO test finished (no shares; close 211.30).
 - TTWO day-trading practice (paper): 39 bars added. Dual Thrust k0.3 no trade today (10 trades, 30% win, value 87.83); ORB-30 no trade today (15 trades, 53% win, value 100.01); buy-and-hold 92.87 over 29 days.
+
+## 2026-12-24 morning run (Thursday, Christmas Eve; market closes 1 PM ET)
+- Account $4.16 (-$0.02 vs Dec 23 row $4.18; $0.00 / 0.0% since $4.16). Cash 3.14; SPCX 0.006519 sh at 156.15 (~$1.02, cost $1.00, +$0.02; target 161.05). No real orders: crypto kill switch on; gap rule off; CHIP disabled; TTWO test finished (last 211.26); SPCX holding; stock plan printed no orders (drawdown breaker active since 2026-11-20, current drawdown 1.79%); no pending or recent stock orders.
+- Watchlab: opened 7 (gainers AGLT, XE, IREN, MSTR; options NOK; gaps USAR, MP); closed 4 (IREN -3.2%, KMX +7.5%, KHC +6.0%, AGLT +18.3%). ROKU unpriced. Options source still READY_FOR_REAL_MONEY (40 closed, 52.5%) - reported only, not traded.
+- Gap watch (paper) closed ASX +1.5%, PBR.A +1.25% (end of day). Gaps scoreboard NOW READY_FOR_REAL_MONEY (185 closed, 50.3% win, avg +0.28%) - reported only, not traded. Dual Thrust: nothing opened or closed.
+- Yahoo universe fetch failed (503s); swing part skipped. Crypto Yahoo fetch worked.
+- Options lab: opened 7 (IREN 14C, NVDA 175C, QQQ 755C, NVDA 115P, PLTR 165P x3 budget ideas; Jan 29), closed 0. Scoreboard by idea: 197 closed, -$19,294; 24 open. QQQ instruments fetched by strike.
+- XRP paper: {"date": "2026-12-24", "xrp_price": 0.8107, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.2533}
+- Meme paper: {"day": "2026-12-23", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
