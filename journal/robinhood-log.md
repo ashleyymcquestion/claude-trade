@@ -1896,3 +1896,7 @@
 - Options lab: opened 7 (IREN 14C, NVDA 175C, QQQ 755C, NVDA 115P, PLTR 165P x3 budget ideas; Jan 29), closed 0. Scoreboard by idea: 197 closed, -$19,294; 24 open. QQQ instruments fetched by strike.
 - XRP paper: {"date": "2026-12-24", "xrp_price": 0.8107, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.2533}
 - Meme paper: {"day": "2026-12-23", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-12-24 midday run (Thursday, Christmas Eve; market closed early at 1 PM ET)
+- Account $4.15 (-$0.03 vs Dec 23 row $4.18; -$0.01 / -0.2% since $4.16). Cash 3.14; SPCX 0.006519 sh, close 155.10 / after-hours 154.74 (~$1.01, cost $1.00, +$0.01; target 161.05). No real orders: crypto kill switch on; gap rule off; CHIP disabled; TTWO test finished (close 211.37); SPCX holding; stock plan printed no orders or cancels (trend:PLTR:enter signal, drawdown breaker active since 2026-11-20); no pending or recent stock orders.
+- Gap watch (paper): run after the early close using the 1 PM regular-session closing prices, so the open gap trades would not sit over the holiday. Closed USAR +6.8% and MP +3.9% ("filled"). Scoreboard 187 closed, 50.8% win, avg +0.33%, still READY_FOR_REAL_MONEY - reported only, not traded. Dual Thrust check skipped (market closed).

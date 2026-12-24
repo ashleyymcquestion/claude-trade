@@ -518,5 +518,5 @@ gainers,XE,2026-12-24,10.96,682.57,up 9.5% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,IREN,2026-12-24,13.601,682.57,up 6.7% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,MSTR,2026-12-24,64.97,682.57,up 5.9% today,open,0,,0.0,0.0,,0.0,0.0
 options,NOK,2026-12-24,8.25,682.57,"options volume 6.9x normal, calls 532.7x puts",open,0,,0.0,0.0,,0.0,0.0
-gaps,USAR,2026-12-24,5.7089,682.57,opened 8.5% below yesterday's close 5.82,open,0,,0.0,0.0,,5.815,0.0
-gaps,MP,2026-12-24,40.02,682.57,opened 6.0% below yesterday's close 40.07,open,0,,0.0,0.0,,40.07,0.0
+gaps,USAR,2026-12-24,5.7089,682.57,opened 8.5% below yesterday's close 5.82,closed,1,2026-12-24,6.095,680.77,filled,5.815,0.0
+gaps,MP,2026-12-24,40.02,682.57,opened 6.0% below yesterday's close 40.07,closed,1,2026-12-24,41.5947,680.77,filled,40.07,0.0
