@@ -1900,3 +1900,8 @@
 ## 2026-12-24 midday run (Thursday, Christmas Eve; market closed early at 1 PM ET)
 - Account $4.15 (-$0.03 vs Dec 23 row $4.18; -$0.01 / -0.2% since $4.16). Cash 3.14; SPCX 0.006519 sh, close 155.10 / after-hours 154.74 (~$1.01, cost $1.00, +$0.01; target 161.05). No real orders: crypto kill switch on; gap rule off; CHIP disabled; TTWO test finished (close 211.37); SPCX holding; stock plan printed no orders or cancels (trend:PLTR:enter signal, drawdown breaker active since 2026-11-20); no pending or recent stock orders.
 - Gap watch (paper): run after the early close using the 1 PM regular-session closing prices, so the open gap trades would not sit over the holiday. Closed USAR +6.8% and MP +3.9% ("filled"). Scoreboard 187 closed, 50.8% win, avg +0.33%, still READY_FOR_REAL_MONEY - reported only, not traded. Dual Thrust check skipped (market closed).
+
+## 2026-12-24 evening run (Thursday, Christmas Eve; early 1 PM close; market shut Dec 25)
+- Account $4.15 (-$0.03 vs Dec 23 row $4.18; -$0.01 / -0.2% since $4.16). Cash 3.14; SPCX 0.006519 sh, close 155.10 / after-hours 154.99 (~$1.01, cost $1.00, unrealized +$0.01; target 161.05). No real orders: TTWO/SPCX planners say market closed; crypto kill switch on; gap rule off; CHIP disabled; no open stock orders; stock plan: market closed.
+- TTWO test finished (no shares; close 211.37).
+- TTWO day-trading practice (paper): 21 bars added (half day). Dual Thrust k0.3 no trade today (10 trades, 30% win, value 87.83); ORB-30 no trade today (15 trades, 53% win, value 100.01); buy-and-hold 92.87 over 29 days.
