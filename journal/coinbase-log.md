@@ -453,3 +453,9 @@ Paper trading (config.coinbase.toml, COINBASE.md).
 ## 2026-12-26 (4:09 PM PT, daily paper run)
 - Paper: btc_trend $4.87 (-2.5%, holds cash), momentum $4.89 (-2.3%, holds cash).
 - Futures paper test: $937.55 (-6.2%), holds flat.
+
+## 2026-12-27 (4:09 PM PT, daily paper run)
+- Paper: btc_trend $4.87 (-2.5%, holds cash), momentum $4.89 (-2.3%, holds cash).
+- week ending 2026-12-27: btc_trend -> cash; momentum -> cash
+- Futures paper test: $937.55 (-6.2%), holds flat.
+- Note: weekly daily candles (Sundays only) came from Coinbase's public market-data API; bid/ask and balance came from the connector.
