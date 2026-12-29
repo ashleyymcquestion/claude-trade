@@ -1959,3 +1959,12 @@
 ## 2026-12-28 evening run (Monday)
 - Account $4.15 (+$0.00 vs Dec 25 row $4.15; -$0.01 / -0.2% since $4.16). SPCX overnight 155.48 (~$1.01, cost $1.00, +$0.01; target 161.05; Dec 28 close 154.47). No real orders: TTWO/SPCX planners say market closed; stock bot skipped all 4 (market closed, not halted); crypto kill switch on; gap rule off; CHIP disabled; no open stock orders. TTWO test finished (close 210.20).
 - TTWO day-trading practice (paper, $100 each since Nov 11): Dual Thrust $87.27 (11 trades, 27% win; today -0.64%), 30-min ORB $99.88 (16 trades, 50% win; today -0.13%), hold TTWO $92.42.
+
+## 2026-12-29 morning run (Tuesday)
+- Account $4.17 (+$0.03 vs Dec 28 row $4.14; +$0.01 / +0.2% since $4.16). Cash $3.14, SPCX 0.006519 sh ~158.08 (~$1.03, cost $1.00, +$0.03; target 161.05, no stop). No real orders: stock bot checked 4, no signals/orders/cancels (not halted; drawdown breaker active since Nov 20, 1.54% vs 15% limit); TTWO test finished (TTWO 209.15); SPCX planner holding at 157.74; CHIP disabled; gap rule off; crypto kill switch on; no pending stock orders.
+- Missed step: yesterday's midday run did not run watch-gap-check, so this morning's gap check closed yesterday's 5 gap paper trades: BILI -6.3% (end of day), SLS +1.5% (end of day), GLXY +0.3% (end of day), IREN +5.6% (target filled), CBRS +3.2% (end of day). Exits at "end of day" used this morning's check, not yesterday's close.
+- Day-trade check: no trades (scoreboard 2 closed, 0% win).
+- Watchlab (paper): opened 5 (gainers IONQ, RGTI, NLST, QBTS; gaps AXTI); closed 3 (ONDS -0.4% time, HSAI -4.8% time, AGLT -12.1% stop). Gainers 193 closed, 39.9% win, avg -0.87%. Scoreboard flags ready_for_real_money for options (40 closed, 52.5% win, avg -0.07%) and gaps (192 closed, 51.6% win, avg +0.35%) - reported only, not traded. Social: nothing new found.
+- Options lab (paper): opened 9 (IONQ 34C momentum; NVDA 170C and QQQ 727C budget-call 2d/5d; NVDA 115P and AMD 320P budget puts); closed 0. long_call structure 69 closed, 13% win, -$16,071 total. No place_option_order.
+- XRP paper: {"date": "2026-12-29", "xrp_price": 0.7483, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1568}
+- Meme paper: {"day": "2026-12-28", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
