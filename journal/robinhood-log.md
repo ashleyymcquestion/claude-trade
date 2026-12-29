@@ -1955,3 +1955,7 @@
 
 ## 2026-12-28 midday run (Monday)
 - Account $4.14 (-$0.01 vs Dec 25 row $4.15; -$0.02 / -0.4% since $4.16). Cash $3.14, SPCX 0.006519 sh at 154.155 (~$1.00, cost $1.00, +$0.00; target 161.05, no stop). No real orders: stock bot checked 4, no signals/orders/cancels (not halted); TTWO test finished (TTWO 210.63); SPCX planner holding; CHIP disabled; gap rule off; crypto kill switch on; no open stock orders. Watchlab/options lab already ran this morning.
+
+## 2026-12-28 evening run (Monday)
+- Account $4.15 (+$0.00 vs Dec 25 row $4.15; -$0.01 / -0.2% since $4.16). SPCX overnight 155.48 (~$1.01, cost $1.00, +$0.01; target 161.05; Dec 28 close 154.47). No real orders: TTWO/SPCX planners say market closed; stock bot skipped all 4 (market closed, not halted); crypto kill switch on; gap rule off; CHIP disabled; no open stock orders. TTWO test finished (close 210.20).
+- TTWO day-trading practice (paper, $100 each since Nov 11): Dual Thrust $87.27 (11 trades, 27% win; today -0.64%), 30-min ORB $99.88 (16 trades, 50% win; today -0.13%), hold TTWO $92.42.
