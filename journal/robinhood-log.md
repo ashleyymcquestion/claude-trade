@@ -1968,3 +1968,7 @@
 - Options lab (paper): opened 9 (IONQ 34C momentum; NVDA 170C and QQQ 727C budget-call 2d/5d; NVDA 115P and AMD 320P budget puts); closed 0. long_call structure 69 closed, 13% win, -$16,071 total. No place_option_order.
 - XRP paper: {"date": "2026-12-29", "xrp_price": 0.7483, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1568}
 - Meme paper: {"day": "2026-12-28", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-12-29 midday run (Tuesday)
+- Account $4.15 (+$0.01 vs Dec 28 row $4.14; -$0.01 / -0.2% since $4.16). Cash $3.14, SPCX 0.006519 sh at 155.07 (~$1.01, cost $1.00, +$0.01; target 161.05, no stop). No real orders: stock bot checked 4, no signals/orders/cancels (not halted; drawdown breaker active since Nov 20, 1.95% vs 15% limit); TTWO test finished (TTWO 207.90); SPCX planner holding; CHIP disabled; gap rule off; crypto kill switch on; no pending or open stock orders.
+- Gap check (run this time; 3:42 PM New York): closed AXTI -1.7% (-1.1% vs QQQ, end of day). Gaps scoreboard 193 closed, 51.3% win, avg +0.34%, ready_for_real_money true (reported only, not traded).
