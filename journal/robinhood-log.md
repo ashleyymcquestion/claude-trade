@@ -1972,3 +1972,8 @@
 ## 2026-12-29 midday run (Tuesday)
 - Account $4.15 (+$0.01 vs Dec 28 row $4.14; -$0.01 / -0.2% since $4.16). Cash $3.14, SPCX 0.006519 sh at 155.07 (~$1.01, cost $1.00, +$0.01; target 161.05, no stop). No real orders: stock bot checked 4, no signals/orders/cancels (not halted; drawdown breaker active since Nov 20, 1.95% vs 15% limit); TTWO test finished (TTWO 207.90); SPCX planner holding; CHIP disabled; gap rule off; crypto kill switch on; no pending or open stock orders.
 - Gap check (run this time; 3:42 PM New York): closed AXTI -1.7% (-1.1% vs QQQ, end of day). Gaps scoreboard 193 closed, 51.3% win, avg +0.34%, ready_for_real_money true (reported only, not traded).
+
+## 2026-12-29 evening run (Tuesday)
+- Account $4.15 (+$0.01 vs Dec 28 row $4.14; -$0.01 / -0.2% since $4.16). SPCX overnight 154.92 (~$1.01, cost $1.00, +$0.01; target 161.05; Dec 29 close 154.50). No real orders: TTWO/SPCX planners say market closed; stock bot skipped all 4 (market closed, not halted; drawdown breaker still active, 1.97%); crypto kill switch on; gap rule off; CHIP disabled; no open stock orders. TTWO test finished (close 208.82).
+- Daily bars for NVDA/AMD came back with an interpolated Dec 29 bar; rh-stock-plan drops interpolated bars, so nothing wrong was merged.
+- TTWO day-trading practice (paper, $100 each since Nov 11; 39 bars added): no trade today. Dual Thrust $87.27 (11 trades, 27% win), 30-min ORB $99.88 (16 trades, 50% win), hold TTWO $91.79.
