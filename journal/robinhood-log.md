@@ -1985,3 +1985,7 @@
 - Options lab (paper): opened 4 (BB 14.5C and S 45C momentum; PLTR 260C budget-call 5d; PLTR 170P budget-put 2d); closed 8 (PLTR call-2d +$103 doubled; NVDA/PLTR/QQQ call-7d -$56/-$12/-$78; NVDA/QQQ put-7d -$21/-$51; NVDA put-5d -$50; QQQ put-2d -$12). FIGS skipped (no 30-45 day expiration). long_call structure 69 closed, 13% win, -$16,071 total. No place_option_order.
 - XRP paper: {"date": "2026-12-30", "xrp_price": 0.7493, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1585}
 - Meme paper: {"day": "2026-12-29", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-12-30 midday run (Wednesday)
+- Account $4.12 (-$0.05 vs Dec 29 row $4.17; -$0.04 / -1.0% since $4.16). Cash $3.14, SPCX 0.006519 sh at 150.315 (~$0.98, cost $1.00, -$0.02; target 161.05, no stop). No real orders: stock bot checked 4, no signals/orders/cancels (not halted; drawdown breaker active since Nov 20, 2.68% vs 15% limit); TTWO test finished (TTWO 205.54); SPCX planner holding at 150.31; CHIP disabled; gap rule off; crypto kill switch on; no pending or open stock orders.
+- Gap check: watch-gap-needs empty (no open gap trades). Day-trade check (3:42 PM New York): closed the PLTR Dual Thrust paper trade -0.97% (-0.57% vs QQQ, end of day). Scoreboard 3 closed, 0% win, avg -0.46%.
