@@ -546,9 +546,9 @@ gainers,PURR,2026-12-31,8.11,662.15,up 6.0% today,open,0,,0.0,0.0,,0.0,0.0
 gainers,SBSW,2026-12-31,7.985,662.15,up 5.3% today,open,0,,0.0,0.0,,0.0,0.0
 buzz,TGB,2026-12-31,7.2511,662.15,4.4x normal volume,open,0,,0.0,0.0,,0.0,0.0
 velocity,TGB,2026-12-31,7.2511,662.15,"up 25.2% today, 1.1% in the last hour, 4.4x volume",open,0,,0.0,0.0,,0.0,0.0
-gaps,NLY,2026-12-31,17.02,662.15,opened 4.8% below yesterday's close 17.77,open,0,,0.0,0.0,,17.765,0.0
-gaps,OTF,2026-12-31,8.185,662.15,opened 4.6% below yesterday's close 8.54,open,0,,0.0,0.0,,8.54,0.0
-gaps,OBDC,2026-12-31,10.11,662.15,opened 3.7% below yesterday's close 10.46,open,0,,0.0,0.0,,10.46,0.0
-gaps,STWD,2026-12-31,10.575,662.15,opened 3.7% below yesterday's close 11.04,open,0,,0.0,0.0,,11.035,0.0
-gaps,RITM,2026-12-31,8.185,662.15,opened 3.5% below yesterday's close 8.47,open,0,,0.0,0.0,,8.47,0.0
+gaps,NLY,2026-12-31,17.02,662.15,opened 4.8% below yesterday's close 17.77,closed,1,2026-12-31,17.105,662.17,end of day,17.765,0.0
+gaps,OTF,2026-12-31,8.185,662.15,opened 4.6% below yesterday's close 8.54,closed,1,2026-12-31,8.315,662.17,end of day,8.54,0.0
+gaps,OBDC,2026-12-31,10.11,662.15,opened 3.7% below yesterday's close 10.46,closed,1,2026-12-31,10.225,662.17,end of day,10.46,0.0
+gaps,STWD,2026-12-31,10.575,662.15,opened 3.7% below yesterday's close 11.04,closed,1,2026-12-31,10.645,662.17,end of day,11.035,0.0
+gaps,RITM,2026-12-31,8.185,662.15,opened 3.5% below yesterday's close 8.47,closed,1,2026-12-31,8.275,662.17,end of day,8.47,0.0
 stacked,TGB,2026-12-31,7.2511,662.15,flagged by gainers + buzz + velocity,open,0,,0.0,0.0,,0.0,0.0

@@ -2002,3 +2002,7 @@
 - Options lab (paper): opened 6 (budget call-7d NVDA 170C 0.82 and QQQ 721C 0.98; put-2d QQQ 530P 0.94; put-5d NVDA 105P 0.91; put-7d NVDA 105P 0.91 and QQQ 530P 0.94); closed 7 (momentum ONDS -$25 stop, ANT -$590 stop; put-5d PLTR -$28; call-2d NVDA -$46, QQQ -$62; put-2d NVDA +$67, AMD +$4). Long calls overall 71 closed, 12.7% win, -$16,686. No place_option_order.
 - XRP paper: {"date": "2026-12-31", "xrp_price": 0.7463, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1537}
 - Meme paper: {"day": "2026-12-30", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2026-12-31 midday run (Thursday)
+- Account $4.13 (+$0.01 vs Dec 30 row $4.12; -$0.03 / -0.7% since $4.16). Cash $3.14, SPCX 0.006519 sh at 152.22 (~$0.99, cost $1.00, -$0.01; target 161.05, no stop). No real orders: stock bot checked 4, orders [], cancels [], not halted; trend:PLTR:enter again skipped by the drawdown breaker (active since 2026-11-20, current drawdown 2.39% vs 15% limit; needs reset_drawdown; already reported this morning). TTWO test finished (TTWO 205.01); SPCX planner holding at 152.22; CHIP disabled; gap rule off; crypto kill switch on; no open stock orders.
+- Gap check (3:42 PM New York): closed 5 gap paper trades at end of day: NLY +0.5%, OTF +1.6%, OBDC +1.1%, STWD +0.7%, RITM +1.1%. Gaps scoreboard 198 closed, 52.5% win, avg +0.35% (ready_for_real_money true - reported only, not traded). Day-trade check: no trades (3 closed, 0% win).
