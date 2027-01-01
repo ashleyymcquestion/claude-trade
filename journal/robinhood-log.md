@@ -2010,3 +2010,9 @@
 ## 2026-12-31 evening run (Thursday)
 - Account $4.14 (+$0.02 vs Dec 30 row $4.12; -$0.02 / -0.5% since $4.16). SPCX overnight 152.92 (~$1.00, cost $1.00, -$0.00; target 161.05; Dec 31 close 152.27). No real orders: TTWO/SPCX planners say market closed; stock bot skipped all 4 (market closed, not halted); crypto kill switch on; gap rule off; CHIP disabled; no open stock orders. TTWO test finished (close 204.85).
 - TTWO day-trading practice (paper, $100 each since Nov 11; 39 bars added): 30-min ORB stopped out today -1.11%. Dual Thrust $87.27 (11 trades, 27% win), 30-min ORB $98.78 (17 trades, 47% win), hold TTWO $90.04.
+
+## 2027-01-01 morning run (Friday, New Year's Day - market closed)
+- Account $4.14 (+$0.02 vs Dec 31 row $4.12; -$0.02 / -0.5% since $4.16). Cash $3.14; SPCX 0.006519 sh, last 152.92 (~$1.00, cost $1.00, -$0.00; target 161.05). No real orders: TTWO/SPCX planners say market closed; stock bot skipped all 4 (market closed, not halted); crypto kill switch on; gap rule off; CHIP disabled; no open stock orders. TTWO test finished (last 205.25).
+- Watchlab/options lab not due (holiday).
+- XRP paper: {"date": "2027-01-01", "xrp_price": 0.746, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1533}
+- Meme paper: {"day": "2026-12-31", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
