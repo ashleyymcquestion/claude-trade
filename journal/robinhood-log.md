@@ -2016,3 +2016,6 @@
 - Watchlab/options lab not due (holiday).
 - XRP paper: {"date": "2027-01-01", "xrp_price": 0.746, "target_weight": 0.0, "traded_usd": 0.0, "paper_value": 1.9437, "hold_xrp_value": 1.1533}
 - Meme paper: {"day": "2026-12-31", "opened": [], "closed": [], "open": 0, "scoreboard": {"trades": 0}}
+
+## 2027-01-01 midday run (New Year's Day - market closed)
+- Account $4.14 (unchanged; +$0.02 vs Dec 31 row $4.12; -$0.02 / -0.5% since $4.16). No real orders: TTWO/SPCX planners say market closed; stock bot skipped all 4 (market closed, not halted); crypto kill switch on; gap rule off; CHIP disabled; no open stock orders. SPCX last 152.92 (target 161.05); TTWO test finished.
