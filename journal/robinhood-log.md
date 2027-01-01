@@ -2006,3 +2006,7 @@
 ## 2026-12-31 midday run (Thursday)
 - Account $4.13 (+$0.01 vs Dec 30 row $4.12; -$0.03 / -0.7% since $4.16). Cash $3.14, SPCX 0.006519 sh at 152.22 (~$0.99, cost $1.00, -$0.01; target 161.05, no stop). No real orders: stock bot checked 4, orders [], cancels [], not halted; trend:PLTR:enter again skipped by the drawdown breaker (active since 2026-11-20, current drawdown 2.39% vs 15% limit; needs reset_drawdown; already reported this morning). TTWO test finished (TTWO 205.01); SPCX planner holding at 152.22; CHIP disabled; gap rule off; crypto kill switch on; no open stock orders.
 - Gap check (3:42 PM New York): closed 5 gap paper trades at end of day: NLY +0.5%, OTF +1.6%, OBDC +1.1%, STWD +0.7%, RITM +1.1%. Gaps scoreboard 198 closed, 52.5% win, avg +0.35% (ready_for_real_money true - reported only, not traded). Day-trade check: no trades (3 closed, 0% win).
+
+## 2026-12-31 evening run (Thursday)
+- Account $4.14 (+$0.02 vs Dec 30 row $4.12; -$0.02 / -0.5% since $4.16). SPCX overnight 152.92 (~$1.00, cost $1.00, -$0.00; target 161.05; Dec 31 close 152.27). No real orders: TTWO/SPCX planners say market closed; stock bot skipped all 4 (market closed, not halted); crypto kill switch on; gap rule off; CHIP disabled; no open stock orders. TTWO test finished (close 204.85).
+- TTWO day-trading practice (paper, $100 each since Nov 11; 39 bars added): 30-min ORB stopped out today -1.11%. Dual Thrust $87.27 (11 trades, 27% win), 30-min ORB $98.78 (17 trades, 47% win), hold TTWO $90.04.
