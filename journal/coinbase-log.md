@@ -475,3 +475,7 @@ Paper trading (config.coinbase.toml, COINBASE.md).
 ## 2026-12-31 (4:09 PM PT, daily paper run)
 - Paper: btc_trend $4.87 (-2.5%, holds cash), momentum $4.89 (-2.3%, holds cash).
 - Futures paper test: $937.39 (-6.3%), holds 1 ETH contract. Trades: ETH 0->1 contracts @ 1601.5.
+
+## 2027-01-01 (4:09 PM PT, daily paper run)
+- Paper: btc_trend $4.87 (-2.5%, holds cash), momentum $4.89 (-2.3%, holds cash).
+- Futures paper test: $931.20 (-6.9%), holds flat. Trades: ETH 1->0 contracts @ 1541.5.
