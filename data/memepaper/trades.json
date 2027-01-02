@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "rule": "breakout",
+  "coin": "POPCAT",
+  "gain": 0.158,
+  "opened": "2027-01-01",
+  "entry": 0.03005100041627884,
+  "status": "open"
+ }
+]
